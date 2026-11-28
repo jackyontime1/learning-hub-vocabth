@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-11-28T00:05:14.699364+00:00",
-  "expected_toronto_date": "2026-11-27",
+  "started_at": "2026-11-28T22:31:35.407123+00:00",
+  "expected_toronto_date": "2026-11-28",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -23,37 +23,22 @@
       "provider": "BBC News",
       "level": "B1",
       "reason": "RuntimeError: Full Thai translation unavailable for article 5fa679ffb68ed57bca"
-    },
-    {
-      "article_id": "4fa516c71aa84f3991",
-      "title": "FedEx airplane overruns runway at Miami airport, temporarily closing all but 1 runway",
-      "provider": "CBC News",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 4fa516c71aa84f3991"
-    },
-    {
-      "article_id": "4c051c50f85a3b2f78",
-      "title": "Small Craft Advisory issued November 27 at 6:48PM EST until November 28 at 11:00AM EST by NWS Newport/Morehead City NC",
-      "provider": "US National Weather Service",
-      "level": "C1",
-      "reason": "RuntimeError: Unable to produce 3 valid useful phrases for C1 reading"
     }
   ],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
-    "cache_rejections": 0,
-    "nllb_retries": 3,
-    "quality_failures": 2,
+    "cache_rejections": 1,
+    "nllb_retries": 1,
+    "quality_failures": 1,
     "rejection_reasons": {
+      "empty-translation": 1,
       "repeated-junk-string": 1,
-      "missing-number:2017,2024": 1,
-      "missing-number:40": 2,
-      "missing-number:68000": 1
+      "missing-number:2017,2024": 1
     }
   },
-  "completed_at": "2026-11-28T00:23:58.111593+00:00",
-  "latest_date": "2026-11-27",
+  "completed_at": "2026-11-28T22:35:42.929366+00:00",
+  "latest_date": "2026-11-28",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -72,13 +57,13 @@
   "fallback_image_count": 7,
   "fallback_images": [
     {
-      "article_id": "7496ddd23187c3acb0",
-      "title": "Religious health-care facilities can continue to ban MAID on site, B.C. Supreme Court rules",
+      "article_id": "d310fa4998b81a0c71",
+      "title": "Major Thanksgiving storm brings flooding, flight delays across US",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "d310fa4998b81a0c71",
-      "title": "Major Thanksgiving storm brings flooding, flight delays across US",
+      "article_id": "c8c44c23ab6ed353f1",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
@@ -87,23 +72,23 @@
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "0d1449e0bb56e722a0",
-      "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
+      "article_id": "0a05a408d12b384457",
+      "title": "Eight killed in Peruvian military helicopter crash",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "e1d57f9f4bb17c22ed",
-      "title": "A seasonal highway closure may be holding back tourism in Alberta’s Foothills",
-      "reason": "No usable free image candidate"
+      "article_id": "27a108398f924b5994",
+      "title": "Is Canada more divided these days? Governor General Louise Arbour isn't worried",
+      "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "d3e584e583e6e54b85",
-      "title": "B.C. NDP MLAs sworn in, but David Eby absent",
-      "reason": "No usable free image candidate"
+      "article_id": "fe86bbaaa7455e4e91",
+      "title": "Former B.C. environment minister George Heyman dead at 77",
+      "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "6e59db02d3344022eb",
-      "title": "Asking About a Restaurant Order",
+      "article_id": "57b91d163d57d38ca8",
+      "title": "A Phone Call from the Driver",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
