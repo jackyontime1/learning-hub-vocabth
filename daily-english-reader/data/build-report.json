@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-11-28T22:31:35.407123+00:00",
-  "expected_toronto_date": "2026-11-28",
+  "started_at": "2026-11-29T22:43:38.128158+00:00",
+  "expected_toronto_date": "2026-11-29",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -18,27 +18,61 @@
   "schema_version": 10,
   "candidate_rejections": [
     {
-      "article_id": "5fa679ffb68ed57bca",
-      "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-      "provider": "BBC News",
+      "article_id": "6410b45401ce94c140",
+      "title": "Special Marine Warning issued November 29 at 4:40PM CST until November 29 at 5:15PM CST by NWS Mobile AL",
+      "provider": "US National Weather Service",
       "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 5fa679ffb68ed57bca"
+      "reason": "RuntimeError: Full Thai translation unavailable for article 6410b45401ce94c140"
+    },
+    {
+      "article_id": "24c15075b47a4ca5fa",
+      "title": "Severe Thunderstorm Warning issued November 29 at 4:36PM CST until November 29 at 5:15PM CST by NWS Louisville KY",
+      "provider": "US National Weather Service",
+      "level": "B1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article 24c15075b47a4ca5fa"
+    },
+    {
+      "article_id": "23ff37d25c1fe6feb1",
+      "title": "Special Weather Statement issued November 29 at 4:33PM CST by NWS Birmingham AL",
+      "provider": "US National Weather Service",
+      "level": "B1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article 23ff37d25c1fe6feb1"
+    },
+    {
+      "article_id": "c355f063c52a33a326",
+      "title": "She killed his sister and her family while driving drunk. Now they're speaking together about forgiveness",
+      "provider": "CBC News",
+      "level": "B1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article c355f063c52a33a326"
+    },
+    {
+      "article_id": "3eac2a0a1ebdde9748",
+      "title": "Spain's socialist PM concedes election to conservatives; far-right poised to join new government",
+      "provider": "CBC News",
+      "level": "C1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article 3eac2a0a1ebdde9748"
     }
   ],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
-    "cache_rejections": 1,
-    "nllb_retries": 1,
-    "quality_failures": 1,
+    "cache_rejections": 0,
+    "nllb_retries": 5,
+    "quality_failures": 5,
     "rejection_reasons": {
-      "empty-translation": 1,
-      "repeated-junk-string": 1,
-      "missing-number:2017,2024": 1
+      "repeated-word-run": 2,
+      "repeated-2-gram": 3,
+      "repeated-3-gram": 3,
+      "missing-number:4:40": 1,
+      "missing-number:10,4:36,5:15": 1,
+      "missing-number:4:36,5:15": 1,
+      "missing-number:4:33": 2,
+      "missing-number:3000": 2,
+      "missing-number:1975": 1
     }
   },
-  "completed_at": "2026-11-28T22:35:42.929366+00:00",
-  "latest_date": "2026-11-28",
+  "completed_at": "2026-11-29T23:07:50.065008+00:00",
+  "latest_date": "2026-11-29",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -54,41 +88,51 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 7,
+  "fallback_image_count": 9,
   "fallback_images": [
     {
-      "article_id": "d310fa4998b81a0c71",
-      "title": "Major Thanksgiving storm brings flooding, flight delays across US",
+      "article_id": "406a70f139a34e3a37",
+      "title": "M 6.7 - 62 km NNW of Yelizovo, Russia",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "e3862898f3e18fa7d9",
+      "title": "Sudan's lost generation: War is stealing the childhood of millions",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "c8c44c23ab6ed353f1",
-      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "article_id": "26df069eee2f5c394c",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "4eeb3c45ac740a2398",
-      "title": "Thanksgiving storm on U.S. East Coast knocks out power, disrupts flights",
+      "article_id": "d130d834aba766b4e8",
+      "title": "Whose lane is it anyway? Why the Alberta UCP is wading into municipal issues",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "bb7b41bd68f9376147",
+      "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "efc46115598e7b5e0b",
+      "title": "14 B.C. premiers have now signed this one-of-a-kind $1 bill since 1971",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "0a05a408d12b384457",
-      "title": "Eight killed in Peruvian military helicopter crash",
+      "article_id": "df7b2123e537c02ee6",
+      "title": "Changing a Train Ticket",
+      "reason": "Selected image was unavailable: HTTPError"
+    },
+    {
+      "article_id": "86da525ee4666ee695",
+      "title": "Sending a Parcel",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "27a108398f924b5994",
-      "title": "Is Canada more divided these days? Governor General Louise Arbour isn't worried",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "fe86bbaaa7455e4e91",
-      "title": "Former B.C. environment minister George Heyman dead at 77",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "57b91d163d57d38ca8",
-      "title": "A Phone Call from the Driver",
+      "article_id": "6032a361bd2ac69dcc",
+      "title": "The Bus Card",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
