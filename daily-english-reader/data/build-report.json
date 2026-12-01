@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-11-29T22:43:38.128158+00:00",
-  "expected_toronto_date": "2026-11-29",
+  "started_at": "2026-12-01T06:57:09.001359+00:00",
+  "expected_toronto_date": "2026-12-01",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -16,63 +16,21 @@
     "C1": 2
   },
   "schema_version": 10,
-  "candidate_rejections": [
-    {
-      "article_id": "6410b45401ce94c140",
-      "title": "Special Marine Warning issued November 29 at 4:40PM CST until November 29 at 5:15PM CST by NWS Mobile AL",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 6410b45401ce94c140"
-    },
-    {
-      "article_id": "24c15075b47a4ca5fa",
-      "title": "Severe Thunderstorm Warning issued November 29 at 4:36PM CST until November 29 at 5:15PM CST by NWS Louisville KY",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 24c15075b47a4ca5fa"
-    },
-    {
-      "article_id": "23ff37d25c1fe6feb1",
-      "title": "Special Weather Statement issued November 29 at 4:33PM CST by NWS Birmingham AL",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 23ff37d25c1fe6feb1"
-    },
-    {
-      "article_id": "c355f063c52a33a326",
-      "title": "She killed his sister and her family while driving drunk. Now they're speaking together about forgiveness",
-      "provider": "CBC News",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article c355f063c52a33a326"
-    },
-    {
-      "article_id": "3eac2a0a1ebdde9748",
-      "title": "Spain's socialist PM concedes election to conservatives; far-right poised to join new government",
-      "provider": "CBC News",
-      "level": "C1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 3eac2a0a1ebdde9748"
-    }
-  ],
-  "practice_story_count": 4,
+  "candidate_rejections": [],
+  "practice_story_count": 8,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 5,
-    "quality_failures": 5,
+    "nllb_retries": 3,
+    "quality_failures": 0,
     "rejection_reasons": {
-      "repeated-word-run": 2,
-      "repeated-2-gram": 3,
-      "repeated-3-gram": 3,
-      "missing-number:4:40": 1,
-      "missing-number:10,4:36,5:15": 1,
-      "missing-number:4:36,5:15": 1,
-      "missing-number:4:33": 2,
-      "missing-number:3000": 2,
-      "missing-number:1975": 1
+      "repeated-junk-string": 2,
+      "missing-number:1997": 1,
+      "missing-number:78": 1
     }
   },
-  "completed_at": "2026-11-29T23:07:50.065008+00:00",
-  "latest_date": "2026-11-29",
+  "completed_at": "2026-12-01T07:29:51.289268+00:00",
+  "latest_date": "2026-12-01",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -88,51 +46,41 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 9,
+  "fallback_image_count": 7,
   "fallback_images": [
     {
-      "article_id": "406a70f139a34e3a37",
-      "title": "M 6.7 - 62 km NNW of Yelizovo, Russia",
+      "article_id": "f69644c8e42b38c6f6",
+      "title": "78% of youth prefer sex education in school, global UN survey finds",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "34f92addaa47bcde65",
+      "title": "Spain's conservative party wins, but will need far-right to govern",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "916048140cbd3674b0",
+      "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "e3862898f3e18fa7d9",
-      "title": "Sudan's lost generation: War is stealing the childhood of millions",
+      "article_id": "6e86f51560e85336f6",
+      "title": "A simple sleep hack could improve your health",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "26df069eee2f5c394c",
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "d130d834aba766b4e8",
-      "title": "Whose lane is it anyway? Why the Alberta UCP is wading into municipal issues",
+      "article_id": "d4cf917bb1d2c45a6c",
+      "title": "Swimmer finds 'holy grail' Lego octopus 3 decades after cargo ship spill",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "bb7b41bd68f9376147",
-      "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "efc46115598e7b5e0b",
-      "title": "14 B.C. premiers have now signed this one-of-a-kind $1 bill since 1971",
+      "article_id": "ef91eeefe0c0f8afc9",
+      "title": "CIA had intelligence on Lee Harvey Oswald before JFK assassination, new report alleges",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "df7b2123e537c02ee6",
-      "title": "Changing a Train Ticket",
-      "reason": "Selected image was unavailable: HTTPError"
-    },
-    {
-      "article_id": "86da525ee4666ee695",
-      "title": "Sending a Parcel",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "6032a361bd2ac69dcc",
-      "title": "The Bus Card",
+      "article_id": "dbf61df042c9387852",
+      "title": "A Low Phone Battery",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
