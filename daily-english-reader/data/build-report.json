@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-02T13:56:13.111949+00:00",
-  "expected_toronto_date": "2026-12-02",
+  "started_at": "2026-12-03T18:15:25.841955+00:00",
+  "expected_toronto_date": "2026-12-03",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -18,89 +18,29 @@
   "schema_version": 10,
   "candidate_rejections": [
     {
-      "article_id": "1ee64bb6b8f949fc12",
-      "title": "Small Craft Advisory issued December 2 at 4:55AM AKST until December 3 at 5:00PM AKST by NWS Juneau AK",
+      "article_id": "2cdd323f6a890bf193",
+      "title": "Flash Flood Warning issued December 3 at 12:13PM CST until December 3 at 2:45PM CST by NWS Shreveport LA",
       "provider": "US National Weather Service",
       "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 1ee64bb6b8f949fc12"
-    },
-    {
-      "article_id": "5ff930bc62c0e4286e",
-      "title": "Small Craft Advisory issued December 2 at 4:55AM AKST until December 3 at 5:00PM AKST by NWS Juneau AK",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 5ff930bc62c0e4286e"
-    },
-    {
-      "article_id": "e99687fa196bd5be4c",
-      "title": "Small Craft Advisory issued December 2 at 4:55AM AKST until December 3 at 5:00PM AKST by NWS Juneau AK",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article e99687fa196bd5be4c"
-    },
-    {
-      "article_id": "c16e40ca138ea3927e",
-      "title": "Small Craft Advisory issued December 2 at 4:55AM AKST until December 3 at 5:00PM AKST by NWS Juneau AK",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article c16e40ca138ea3927e"
-    },
-    {
-      "article_id": "b1027b90fcf6ce9968",
-      "title": "Small Craft Advisory issued December 2 at 4:55AM AKST until December 3 at 5:00PM AKST by NWS Juneau AK",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article b1027b90fcf6ce9968"
-    },
-    {
-      "article_id": "0784f78e64d8e8ee19",
-      "title": "Small Craft Advisory issued December 2 at 4:55AM AKST until December 3 at 5:00PM AKST by NWS Juneau AK",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 0784f78e64d8e8ee19"
-    },
-    {
-      "article_id": "dc0c06f588bb6eed34",
-      "title": "Small Craft Advisory issued December 2 at 4:55AM AKST until December 3 at 5:00PM AKST by NWS Juneau AK",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article dc0c06f588bb6eed34"
-    },
-    {
-      "article_id": "68f680372f52f323f6",
-      "title": "Small Craft Advisory issued December 2 at 4:55AM AKST until December 3 at 5:00PM AKST by NWS Juneau AK",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 68f680372f52f323f6"
-    },
-    {
-      "article_id": "d1d61e23714f5a18b9",
-      "title": "Small Craft Advisory issued December 2 at 4:55AM AKST until December 3 at 5:00PM AKST by NWS Juneau AK",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article d1d61e23714f5a18b9"
+      "reason": "RuntimeError: Full Thai translation unavailable for article 2cdd323f6a890bf193"
     }
   ],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 9,
-    "quality_failures": 9,
+    "nllb_retries": 4,
+    "quality_failures": 1,
     "rejection_reasons": {
-      "missing-number:25,4": 2,
-      "missing-number:4": 2,
-      "missing-number:9": 2,
-      "missing-number:6": 3,
-      "missing-number:10,6": 2,
-      "missing-number:25": 2,
-      "missing-number:15,30": 2,
-      "missing-number:15,5": 2,
-      "missing-number:15,6": 1
+      "repeated-junk-string": 1,
+      "missing-number:12:13": 2,
+      "missing-number:26": 1,
+      "missing-month:June": 1,
+      "missing-number:12,2026": 1
     }
   },
-  "completed_at": "2026-12-02T14:22:20.095192+00:00",
-  "latest_date": "2026-12-02",
+  "completed_at": "2026-12-03T18:38:34.623589+00:00",
+  "latest_date": "2026-12-03",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -116,56 +56,41 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 10,
+  "fallback_image_count": 7,
   "fallback_images": [
     {
-      "article_id": "93df594554c0e41c80",
-      "title": "After getting HIV medication in a parking garage, this P.E.I. man says there has to be a better way",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "1384cb264559b5327f",
-      "title": "Russian strike on Kharkiv bus station kills 6, wounds 12",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "c64fd989e9b90fc883",
-      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "ca0304fbae4f16561e",
-      "title": "Ugandan music legend Jose Chameleone dies aged 47",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "d0d194a0453aeddc0b",
-      "title": "Small Craft Advisory issued December 2 at 4:55AM AKST until December 3 at 5:00PM AKST by NWS Juneau AK",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "b12b3042eeaaaacc21",
-      "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "790e20e6f51456a87d",
-      "title": "Changing a Work Shift",
-      "reason": "Selected image was unavailable: HTTPError"
-    },
-    {
-      "article_id": "4fd4537ba602712ae0",
-      "title": "Making a Clinic Appointment",
+      "article_id": "b9562dec9682528edb",
+      "title": "Onslaught of petitions 'severely strained' Elections Alberta resources in lead-up to referendum: report",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "b02087d2ba01c3e5df",
-      "title": "Meeting a New Neighbor",
+      "article_id": "f3c3b64b26acb897cd",
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "eb696e87197a28c02d",
-      "title": "Laundry Before the Rain",
+      "article_id": "ba1cc747e8b94bbb3f",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "ea9a0d59f5674e26d1",
+      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "9d4ea1099e0b7a46de",
+      "title": "Legendary investor Warren Buffett dies",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "1da49412a83a0ba29d",
+      "title": "Dart legend puts his vodka-preserved amputated toe up for auction",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "6911a15701245b6364",
+      "title": "Returning the Wrong Shirt",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
