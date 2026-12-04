@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-03T18:15:25.841955+00:00",
-  "expected_toronto_date": "2026-12-03",
+  "started_at": "2026-12-04T23:18:33.602709+00:00",
+  "expected_toronto_date": "2026-12-04",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -18,11 +18,32 @@
   "schema_version": 10,
   "candidate_rejections": [
     {
-      "article_id": "2cdd323f6a890bf193",
-      "title": "Flash Flood Warning issued December 3 at 12:13PM CST until December 3 at 2:45PM CST by NWS Shreveport LA",
+      "article_id": "5369f6e1888525df50",
+      "title": "Small Craft Advisory issued December 4 at 1:59PM AKST until December 5 at 5:00PM AKST by NWS Juneau AK",
       "provider": "US National Weather Service",
       "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 2cdd323f6a890bf193"
+      "reason": "RuntimeError: Full Thai translation unavailable for article 5369f6e1888525df50"
+    },
+    {
+      "article_id": "4a67d8e287504d468a",
+      "title": "Gale Warning issued December 4 at 1:59PM AKST until December 5 at 5:00PM AKST by NWS Juneau AK",
+      "provider": "US National Weather Service",
+      "level": "B1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article 4a67d8e287504d468a"
+    },
+    {
+      "article_id": "56249865534313c930",
+      "title": "Small Craft Advisory issued December 4 at 1:59PM AKST until December 5 at 5:00PM AKST by NWS Juneau AK",
+      "provider": "US National Weather Service",
+      "level": "B1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article 56249865534313c930"
+    },
+    {
+      "article_id": "f37c0f75e60f666f92",
+      "title": "Gale Warning issued December 4 at 1:59PM AKST until December 5 at 5:00PM AKST by NWS Juneau AK",
+      "provider": "US National Weather Service",
+      "level": "B1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article f37c0f75e60f666f92"
     }
   ],
   "practice_story_count": 4,
@@ -30,17 +51,16 @@
   "translation_quality": {
     "cache_rejections": 0,
     "nllb_retries": 4,
-    "quality_failures": 1,
+    "quality_failures": 4,
     "rejection_reasons": {
-      "repeated-junk-string": 1,
-      "missing-number:12:13": 2,
-      "missing-number:26": 1,
-      "missing-month:June": 1,
-      "missing-number:12,2026": 1
+      "missing-number:12,13": 2,
+      "missing-number:15": 2,
+      "missing-number:14,15,30": 2,
+      "missing-number:14,17": 2
     }
   },
-  "completed_at": "2026-12-03T18:38:34.623589+00:00",
-  "latest_date": "2026-12-03",
+  "completed_at": "2026-12-04T23:34:31.051945+00:00",
+  "latest_date": "2026-12-04",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -59,38 +79,38 @@
   "fallback_image_count": 7,
   "fallback_images": [
     {
-      "article_id": "b9562dec9682528edb",
-      "title": "Onslaught of petitions 'severely strained' Elections Alberta resources in lead-up to referendum: report",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "f3c3b64b26acb897cd",
-      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "ba1cc747e8b94bbb3f",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "ea9a0d59f5674e26d1",
-      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "9d4ea1099e0b7a46de",
-      "title": "Legendary investor Warren Buffett dies",
+      "article_id": "31f72305dcf9c14d66",
+      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "1da49412a83a0ba29d",
-      "title": "Dart legend puts his vodka-preserved amputated toe up for auction",
+      "article_id": "7c61696be094be6c3b",
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "6911a15701245b6364",
-      "title": "Returning the Wrong Shirt",
+      "article_id": "f629183713c0f67df1",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "8297a2051b11f76e87",
+      "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "8ec54c87e269d36391",
+      "title": "U.S. Supreme Court declines to halt execution of Fort Hood shooter",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "90db5a55ca94ef899d",
+      "title": "Gale Warning issued December 4 at 1:59PM AKST until December 5 at 5:00PM AKST by NWS Juneau AK",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "36c45a19b5caf3df38",
+      "title": "Checking a Bank Transfer",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
