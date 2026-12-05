@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-04T23:18:33.602709+00:00",
-  "expected_toronto_date": "2026-12-04",
+  "started_at": "2026-12-05T22:44:15.844867+00:00",
+  "expected_toronto_date": "2026-12-05",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -18,49 +18,44 @@
   "schema_version": 10,
   "candidate_rejections": [
     {
-      "article_id": "5369f6e1888525df50",
-      "title": "Small Craft Advisory issued December 4 at 1:59PM AKST until December 5 at 5:00PM AKST by NWS Juneau AK",
+      "article_id": "4408100f66d5485b32",
+      "title": "Severe Thunderstorm Warning issued December 5 at 4:40PM CST until December 5 at 5:30PM CST by NWS Little Rock AR",
       "provider": "US National Weather Service",
       "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 5369f6e1888525df50"
+      "reason": "RuntimeError: Full Thai translation unavailable for article 4408100f66d5485b32"
     },
     {
-      "article_id": "4a67d8e287504d468a",
-      "title": "Gale Warning issued December 4 at 1:59PM AKST until December 5 at 5:00PM AKST by NWS Juneau AK",
+      "article_id": "64ff871d2493119924",
+      "title": "Severe Thunderstorm Warning issued December 5 at 4:42PM CST until December 5 at 5:15PM CST by NWS Norman OK",
       "provider": "US National Weather Service",
       "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 4a67d8e287504d468a"
+      "reason": "RuntimeError: Unable to produce 3 valid useful phrases for B1 reading"
     },
     {
-      "article_id": "56249865534313c930",
-      "title": "Small Craft Advisory issued December 4 at 1:59PM AKST until December 5 at 5:00PM AKST by NWS Juneau AK",
+      "article_id": "36b55ae075d050cd4d",
+      "title": "Tornado Warning issued December 5 at 4:40PM CST until December 5 at 5:00PM CST by NWS Norman OK",
       "provider": "US National Weather Service",
       "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 56249865534313c930"
-    },
-    {
-      "article_id": "f37c0f75e60f666f92",
-      "title": "Gale Warning issued December 4 at 1:59PM AKST until December 5 at 5:00PM AKST by NWS Juneau AK",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article f37c0f75e60f666f92"
+      "reason": "RuntimeError: Full Thai translation unavailable for article 36b55ae075d050cd4d"
     }
   ],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 4,
-    "quality_failures": 4,
+    "nllb_retries": 3,
+    "quality_failures": 2,
     "rejection_reasons": {
-      "missing-number:12,13": 2,
-      "missing-number:15": 2,
-      "missing-number:14,15,30": 2,
-      "missing-number:14,17": 2
+      "missing-number:18,35,4:40,5:30": 1,
+      "missing-unit:\\bmiles?\\b": 1,
+      "missing-number:4:40,5:30": 1,
+      "missing-number:4:40": 2,
+      "repeated-junk-string": 1,
+      "missing-number:2027": 1
     }
   },
-  "completed_at": "2026-12-04T23:34:31.051945+00:00",
-  "latest_date": "2026-12-04",
+  "completed_at": "2026-12-05T22:50:09.161799+00:00",
+  "latest_date": "2026-12-05",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -79,38 +74,38 @@
   "fallback_image_count": 7,
   "fallback_images": [
     {
-      "article_id": "31f72305dcf9c14d66",
-      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+      "article_id": "885c3d2214fa0709bd",
+      "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "7c61696be094be6c3b",
-      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "article_id": "9cb0cc89451e309cfc",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "63c5fb24c22d301089",
+      "title": "CPKC doubles down on hydrogen locomotives with manufacturing growth in Alberta",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "f629183713c0f67df1",
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "article_id": "fa393b561c5072521f",
+      "title": "U.S. fighter pilot rescued after F-16 goes down over Strait of Hormuz",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "8297a2051b11f76e87",
-      "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+      "article_id": "236a1ebfc2b70601c2",
+      "title": "Fort Hood shooter makes last-ditch attempt to block execution after Supreme Court denial",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "8ec54c87e269d36391",
-      "title": "U.S. Supreme Court declines to halt execution of Fort Hood shooter",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "90db5a55ca94ef899d",
-      "title": "Gale Warning issued December 4 at 1:59PM AKST until December 5 at 5:00PM AKST by NWS Juneau AK",
+      "article_id": "a0643c6419d64b946e",
+      "title": "Severe Thunderstorm Warning issued December 5 at 4:42PM CST until December 5 at 5:15PM CST by NWS Springfield MO",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "36c45a19b5caf3df38",
-      "title": "Checking a Bank Transfer",
+      "article_id": "3ae1a2c1a12ba5c9bc",
+      "title": "Asking About a Restaurant Order",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
