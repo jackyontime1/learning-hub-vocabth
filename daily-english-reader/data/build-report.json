@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-06T22:49:32.616839+00:00",
-  "expected_toronto_date": "2026-12-06",
+  "started_at": "2026-12-08T05:06:32.229850+00:00",
+  "expected_toronto_date": "2026-12-08",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -18,60 +18,55 @@
   "schema_version": 10,
   "candidate_rejections": [
     {
-      "article_id": "816b2f7bffcb5dd09c",
-      "title": "Alberta MLA Peter Guthrie resigns as Progressive Tory leader, one year after party established",
+      "article_id": "5d3b752b007cb1dace",
+      "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+      "provider": "BBC News",
+      "level": "B2",
+      "reason": "RuntimeError: Full Thai translation unavailable for article 5d3b752b007cb1dace"
+    },
+    {
+      "article_id": "1ef2d4f81d3a834cd4",
+      "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
       "provider": "CBC News",
       "level": "B2",
-      "reason": "RuntimeError: Unable to produce 3 valid useful phrases for B2 reading"
+      "reason": "RuntimeError: Full Thai translation unavailable for article 1ef2d4f81d3a834cd4"
     },
     {
-      "article_id": "ef3c971b9a7b6d40ca",
-      "title": "Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials",
-      "provider": "CBC News",
-      "level": "C1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article ef3c971b9a7b6d40ca"
-    },
-    {
-      "article_id": "bb3c2117dbc275d1f6",
-      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "article_id": "78e3d522f7805af294",
+      "title": "How 23/5 stock trading could change the markets",
       "provider": "NPR",
       "level": "C1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article bb3c2117dbc275d1f6"
+      "reason": "RuntimeError: Full Thai translation unavailable for article 78e3d522f7805af294"
     },
     {
-      "article_id": "9fbf313db26c016ab3",
-      "title": "Severe Thunderstorm Warning issued December 6 at 4:44PM CST until December 6 at 5:30PM CST by NWS Paducah KY",
+      "article_id": "a40fada90bfc7d3389",
+      "title": "Small Craft Advisory issued December 7 at 11:59PM EST until December 8 at 3:00AM EST by NWS Upton NY",
       "provider": "US National Weather Service",
       "level": "C1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 9fbf313db26c016ab3"
-    },
-    {
-      "article_id": "ec8f28452c6fe0d3b6",
-      "title": "Tornado Warning issued December 6 at 4:47PM CST until December 6 at 5:30PM CST by NWS Birmingham AL",
-      "provider": "US National Weather Service",
-      "level": "C1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article ec8f28452c6fe0d3b6"
+      "reason": "RuntimeError: Unable to produce 3 valid useful phrases for C1 reading"
     }
   ],
-  "practice_story_count": 4,
+  "practice_story_count": 8,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
     "nllb_retries": 5,
-    "quality_failures": 4,
+    "quality_failures": 3,
     "rejection_reasons": {
       "repeated-junk-string": 1,
-      "missing-number:2010": 2,
-      "missing-number:2025": 2,
-      "missing-number:11,30,4:44": 1,
-      "missing-number:30,4:44": 1,
-      "missing-number:40,4:46,8": 1,
-      "missing-unit:\\bmiles?\\b": 1,
-      "missing-number:40,4:46": 1
+      "missing-number:113": 1,
+      "missing-number:149,195": 1,
+      "missing-unit:\\bdollars?\\b|[$]": 1,
+      "missing-number:55": 1,
+      "collapsed-paragraphs": 2,
+      "missing-number:13": 1,
+      "unexpected-non-thai-script": 1,
+      "missing-number:2:00": 2,
+      "missing-number:29000": 1
     }
   },
-  "completed_at": "2026-12-06T23:17:38.736796+00:00",
-  "latest_date": "2026-12-06",
+  "completed_at": "2026-12-08T05:42:16.330948+00:00",
+  "latest_date": "2026-12-08",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -87,46 +82,51 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 8,
+  "fallback_image_count": 9,
   "fallback_images": [
     {
-      "article_id": "d3f3fcaf5271d209a6",
-      "title": "She was in the building during the Polytechnique massacre. Now her daughter is a student there",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "3fcb6642c422d9008d",
-      "title": "Canada's Armed Forces heading to Rankin Inlet to help with power issues",
+      "article_id": "415f1ce375ef076507",
+      "title": "Fact check: Did more than 29,000 Canadians die on a waiting list?",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "696d2cffd517c4b523",
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "article_id": "86b17b94fafb69dd65",
+      "title": "Oldest Sumatran orangutan in North America dies at Toronto Zoo",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "ffb4105cb1158dc86d",
-      "title": "Winter Weather Advisory issued December 6 at 1:46PM AKST until December 7 at 6:00PM AKST by NWS Anchorage AK",
+      "article_id": "0af70d1dbd5a6536a1",
+      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "fcdffebae87ef0b653",
-      "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
+      "article_id": "f2fce736e55be94085",
+      "title": "Toronto Public Health declares mpox outbreak in city due to 'pretty significant' jump in cases",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "b3857809860b4c96da",
-      "title": "Tornado Warning issued December 6 at 4:44PM CST until December 6 at 5:00PM CST by NWS Birmingham AL",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "9962b6941ac229bcf2",
-      "title": "A Phone Call from the Driver",
+      "article_id": "b4ca98384aa949230c",
+      "title": "Infectious disease specialist discusses the risk for measles in adults",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "276212706f31d55682",
-      "title": "The Bus Card",
+      "article_id": "9a03e8fdf3d0096f88",
+      "title": "Vance says TikTok settlement to be leveraged for Trump's Washington construction projects",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "be60acbd18cdc0a617",
+      "title": "Leaving a Phone for Repair",
+      "reason": "Selected image was unavailable: HTTPError"
+    },
+    {
+      "article_id": "f12bfee0af36b3b138",
+      "title": "Returning a Library Book",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "33ef079fefb7d9e066",
+      "title": "A Low Phone Battery",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
