@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "started_at": "2026-12-08T05:06:32.229850+00:00",
+  "started_at": "2026-12-09T01:54:32.908134+00:00",
   "expected_toronto_date": "2026-12-08",
   "free_only": true,
   "demo_mode": false,
@@ -18,54 +18,40 @@
   "schema_version": 10,
   "candidate_rejections": [
     {
-      "article_id": "5d3b752b007cb1dace",
-      "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+      "article_id": "916a57b08ac2bb9729",
+      "title": "Storm Warning issued December 8 at 4:26PM AKST until December 10 at 5:00AM AKST by NWS Anchorage AK",
+      "provider": "US National Weather Service",
+      "level": "B1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article 916a57b08ac2bb9729"
+    },
+    {
+      "article_id": "c789c3a051f2f4ab63",
+      "title": "Gale Warning issued December 8 at 4:26PM AKST until December 10 at 5:00AM AKST by NWS Anchorage AK",
+      "provider": "US National Weather Service",
+      "level": "B1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article c789c3a051f2f4ab63"
+    },
+    {
+      "article_id": "b51c61196a81447d70",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
       "provider": "BBC News",
       "level": "B2",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 5d3b752b007cb1dace"
-    },
-    {
-      "article_id": "1ef2d4f81d3a834cd4",
-      "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
-      "provider": "CBC News",
-      "level": "B2",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 1ef2d4f81d3a834cd4"
-    },
-    {
-      "article_id": "78e3d522f7805af294",
-      "title": "How 23/5 stock trading could change the markets",
-      "provider": "NPR",
-      "level": "C1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 78e3d522f7805af294"
-    },
-    {
-      "article_id": "a40fada90bfc7d3389",
-      "title": "Small Craft Advisory issued December 7 at 11:59PM EST until December 8 at 3:00AM EST by NWS Upton NY",
-      "provider": "US National Weather Service",
-      "level": "C1",
-      "reason": "RuntimeError: Unable to produce 3 valid useful phrases for C1 reading"
+      "reason": "RuntimeError: Full Thai translation unavailable for article b51c61196a81447d70"
     }
   ],
-  "practice_story_count": 8,
+  "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 5,
+    "nllb_retries": 3,
     "quality_failures": 3,
     "rejection_reasons": {
-      "repeated-junk-string": 1,
-      "missing-number:113": 1,
-      "missing-number:149,195": 1,
-      "missing-unit:\\bdollars?\\b|[$]": 1,
-      "missing-number:55": 1,
-      "collapsed-paragraphs": 2,
-      "missing-number:13": 1,
-      "unexpected-non-thai-script": 1,
-      "missing-number:2:00": 2,
-      "missing-number:29000": 1
+      "missing-number:10,22,9": 2,
+      "missing-number:13": 2,
+      "missing-number:2020": 2
     }
   },
-  "completed_at": "2026-12-08T05:42:16.330948+00:00",
+  "completed_at": "2026-12-09T02:14:15.699387+00:00",
   "latest_date": "2026-12-08",
   "total_story_count": 70,
   "today_story_count": 10,
@@ -85,33 +71,33 @@
   "fallback_image_count": 9,
   "fallback_images": [
     {
-      "article_id": "415f1ce375ef076507",
-      "title": "Fact check: Did more than 29,000 Canadians die on a waiting list?",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "86b17b94fafb69dd65",
-      "title": "Oldest Sumatran orangutan in North America dies at Toronto Zoo",
+      "article_id": "fc4a35c6f09b439a6e",
+      "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "0af70d1dbd5a6536a1",
-      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+      "article_id": "ef77f787c700a688f0",
+      "title": "Inside the American ‘conquest’ of Venezuela",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "f2fce736e55be94085",
-      "title": "Toronto Public Health declares mpox outbreak in city due to 'pretty significant' jump in cases",
+      "article_id": "26fecd45ac82458ad6",
+      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on presidential run",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "b4ca98384aa949230c",
-      "title": "Infectious disease specialist discusses the risk for measles in adults",
-      "reason": "Selected image was unavailable: ValueError"
+      "article_id": "67e2b9275941ed0321",
+      "title": "Woman and 8 dogs dead in fire at B.C. dog sanctuary",
+      "reason": "No usable free image candidate"
     },
     {
       "article_id": "9a03e8fdf3d0096f88",
       "title": "Vance says TikTok settlement to be leveraged for Trump's Washington construction projects",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "b60342aebece6e5c2b",
+      "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
       "reason": "No usable free image candidate"
     },
     {
