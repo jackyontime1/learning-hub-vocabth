@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-10T06:17:28.748620+00:00",
-  "expected_toronto_date": "2026-12-10",
+  "started_at": "2026-12-11T08:07:03.858072+00:00",
+  "expected_toronto_date": "2026-12-11",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -16,43 +16,17 @@
     "C1": 2
   },
   "schema_version": 10,
-  "candidate_rejections": [
-    {
-      "article_id": "c0ff88d3843e113f6d",
-      "title": "Small Craft Advisory issued December 9 at 9:10PM AKST until December 10 at 5:00PM AKST by NWS Juneau AK",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article c0ff88d3843e113f6d"
-    },
-    {
-      "article_id": "0acb4404796e89dd67",
-      "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
-      "provider": "NPR",
-      "level": "C1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 0acb4404796e89dd67"
-    },
-    {
-      "article_id": "5ecfb092d92bb66123",
-      "title": "Has Australia's under-16s social media ban worked, one year on?",
-      "provider": "BBC News",
-      "level": "B2",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 5ecfb092d92bb66123"
-    }
-  ],
-  "practice_story_count": 8,
+  "candidate_rejections": [],
+  "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 3,
-    "quality_failures": 3,
-    "rejection_reasons": {
-      "missing-number:9": 2,
-      "missing-unit:\\bdegrees?\\b|°[CF]\\b": 2,
-      "missing-number:2025": 2
-    }
+    "nllb_retries": 0,
+    "quality_failures": 0,
+    "rejection_reasons": {}
   },
-  "completed_at": "2026-12-10T06:46:51.135800+00:00",
-  "latest_date": "2026-12-10",
+  "completed_at": "2026-12-11T08:18:02.611708+00:00",
+  "latest_date": "2026-12-11",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -71,29 +45,29 @@
   "fallback_image_count": 7,
   "fallback_images": [
     {
+      "article_id": "7a79a22eab1ff511e1",
+      "title": "Vancouver Island resort evacuated due to floods as storm passes through",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "75870adb2145514b79",
+      "title": "Rip Current Statement issued December 11 at 3:59AM AST until December 11 at 6:00AM AST by NWS San Juan PR",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "e4b88633e88b1ccc53",
+      "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "53a9133f3ee98ca5e6",
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
       "article_id": "1dbfac1a338e4a5c44",
       "title": "As drug prices spiral higher, patients face sobering choices",
       "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "bd19a38710c1ddad52",
-      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "07a0f6eeb6f3d6142d",
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "5cc71bfd18dd0f20a2",
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "b60342aebece6e5c2b",
-      "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
-      "reason": "No usable free image candidate"
     },
     {
       "article_id": "53b9e9046bcde8d9d2",
@@ -101,8 +75,8 @@
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "f2cc4541a294a465c7",
-      "title": "Making a Clinic Appointment",
+      "article_id": "3312fe52d497fbc8e7",
+      "title": "Returning the Wrong Shirt",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
