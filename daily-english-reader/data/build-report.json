@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-11T08:07:03.858072+00:00",
-  "expected_toronto_date": "2026-12-11",
+  "started_at": "2026-12-12T08:15:49.311306+00:00",
+  "expected_toronto_date": "2026-12-12",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -16,17 +16,41 @@
     "C1": 2
   },
   "schema_version": 10,
-  "candidate_rejections": [],
+  "candidate_rejections": [
+    {
+      "article_id": "c9d2289bcb1965822b",
+      "title": "Can the lessons of 1929 help us avert another economic crisis?",
+      "provider": "NPR",
+      "level": "B1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article c9d2289bcb1965822b"
+    },
+    {
+      "article_id": "4046360d6872708427",
+      "title": "'I will never forgive you,' murder victim's daughter tells her dad",
+      "provider": "CBC News",
+      "level": "C1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article 4046360d6872708427"
+    }
+  ],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 0,
-    "quality_failures": 0,
-    "rejection_reasons": {}
+    "nllb_retries": 4,
+    "quality_failures": 2,
+    "rejection_reasons": {
+      "missing-number:2025": 2,
+      "repeated-word-run": 1,
+      "repeated-2-gram": 1,
+      "repeated-3-gram": 1,
+      "repeated-junk-string": 1,
+      "missing-number:2024": 1,
+      "missing-unit:\\bdegrees?\\b|°[CF]\\b": 2,
+      "missing-number:2024,38": 1
+    }
   },
-  "completed_at": "2026-12-11T08:18:02.611708+00:00",
-  "latest_date": "2026-12-11",
+  "completed_at": "2026-12-12T08:23:56.127769+00:00",
+  "latest_date": "2026-12-12",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -45,38 +69,38 @@
   "fallback_image_count": 7,
   "fallback_images": [
     {
-      "article_id": "7a79a22eab1ff511e1",
-      "title": "Vancouver Island resort evacuated due to floods as storm passes through",
+      "article_id": "20b232cab947fc95a7",
+      "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "75870adb2145514b79",
-      "title": "Rip Current Statement issued December 11 at 3:59AM AST until December 11 at 6:00AM AST by NWS San Juan PR",
+      "article_id": "7261fc4b8f3f9e2f78",
+      "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "82d369d8dcf7ea77c9",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "e4b88633e88b1ccc53",
-      "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+      "article_id": "8a282a02bd88293e31",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "53a9133f3ee98ca5e6",
-      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "article_id": "8e93ba127405abb4ea",
+      "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "1dbfac1a338e4a5c44",
-      "title": "As drug prices spiral higher, patients face sobering choices",
+      "article_id": "f4d5e87c60e6e9c89a",
+      "title": "Annual respiratory virus season is here",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "53b9e9046bcde8d9d2",
-      "title": "Governor General criticized for saying war crime allegations against Israel are 'very credible'",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "3312fe52d497fbc8e7",
-      "title": "Returning the Wrong Shirt",
+      "article_id": "2ec2291053a78d5247",
+      "title": "Checking a Bank Transfer",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
