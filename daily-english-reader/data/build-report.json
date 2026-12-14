@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-13T06:28:38.262073+00:00",
-  "expected_toronto_date": "2026-12-13",
+  "started_at": "2026-12-14T06:29:27.239531+00:00",
+  "expected_toronto_date": "2026-12-14",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -16,44 +16,19 @@
     "C1": 2
   },
   "schema_version": 10,
-  "candidate_rejections": [
-    {
-      "article_id": "bec0a4f8de471b6e0f",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "provider": "BBC News",
-      "level": "B2",
-      "reason": "RuntimeError: Full Thai translation unavailable for article bec0a4f8de471b6e0f"
-    },
-    {
-      "article_id": "a43ecaf27214c0a31c",
-      "title": "Storm Watch issued December 13 at 1:27AM EST until December 15 at 6:00AM EST by NWS Upton NY",
-      "provider": "US National Weather Service",
-      "level": "C1",
-      "reason": "RuntimeError: Unable to produce 3 valid useful phrases for C1 reading"
-    },
-    {
-      "article_id": "c9d2289bcb1965822b",
-      "title": "Can the lessons of 1929 help us avert another economic crisis?",
-      "provider": "NPR",
-      "level": "C1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article c9d2289bcb1965822b"
-    }
-  ],
+  "candidate_rejections": [],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
-    "cache_rejections": 1,
-    "nllb_retries": 2,
-    "quality_failures": 2,
+    "cache_rejections": 0,
+    "nllb_retries": 1,
+    "quality_failures": 0,
     "rejection_reasons": {
-      "unexpected-non-thai-script": 2,
-      "repeated-junk-string": 1,
-      "empty-translation": 1,
-      "missing-number:2025": 2
+      "repeated-junk-string": 1
     }
   },
-  "completed_at": "2026-12-13T06:42:47.340573+00:00",
-  "latest_date": "2026-12-13",
+  "completed_at": "2026-12-14T06:39:47.122917+00:00",
+  "latest_date": "2026-12-14",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -72,23 +47,23 @@
   "fallback_image_count": 8,
   "fallback_images": [
     {
-      "article_id": "efef1b5b0d65467663",
-      "title": "When Trump cut funding for a major Arctic climate report, scientists went rogue and did it anyway",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "17fa27766c4956ae3a",
-      "title": "Winnipeg's Chinese community rallies in support of man killed after NYC subway attack",
+      "article_id": "aac7bcdef3bb72e093",
+      "title": "National menopause medication shortage leaves Manitoba patients counting patches, seeking alternatives",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "fe3b48679f77cafc08",
-      "title": "Drought kills off some Christmas trees in Interior B.C., raising fears for future seasons",
+      "article_id": "6c66d375e0a3d292bf",
+      "title": "Canadian Parks and Wilderness Society mass resignation in Quebec leads to greenwashing questions",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "a4b15df7c42f7db557",
-      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "article_id": "8c06a8d72e0b18550e",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "bcbc6862222feaa0d0",
+      "title": "What a bygone era of rum says about N.L. — then and now",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
@@ -97,18 +72,18 @@
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "f4d5e87c60e6e9c89a",
-      "title": "Annual respiratory virus season is here",
+      "article_id": "699e242a0fa142f720",
+      "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "5cb57a6891f3960c7b",
-      "title": "Asking About a Restaurant Order",
+      "article_id": "b51d2e831101e8f13c",
+      "title": "A Phone Call from the Driver",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "034a1574d85f61a121",
-      "title": "The Bus Card",
+      "article_id": "1726136a1b2dc96430",
+      "title": "The Lunch Box",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
