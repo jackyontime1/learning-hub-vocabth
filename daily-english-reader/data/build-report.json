@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-14T06:29:27.239531+00:00",
-  "expected_toronto_date": "2026-12-14",
+  "started_at": "2026-12-15T12:44:44.586932+00:00",
+  "expected_toronto_date": "2026-12-15",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -16,19 +16,30 @@
     "C1": 2
   },
   "schema_version": 10,
-  "candidate_rejections": [],
+  "candidate_rejections": [
+    {
+      "article_id": "7a23952de0fe23cb33",
+      "title": "Small Craft Advisory issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "provider": "US National Weather Service",
+      "level": "B1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article 7a23952de0fe23cb33"
+    }
+  ],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 1,
-    "quality_failures": 0,
+    "nllb_retries": 2,
+    "quality_failures": 1,
     "rejection_reasons": {
-      "repeated-junk-string": 1
+      "missing-number:7": 2,
+      "repeated-word-run": 1,
+      "repeated-2-gram": 1,
+      "repeated-3-gram": 1
     }
   },
-  "completed_at": "2026-12-14T06:39:47.122917+00:00",
-  "latest_date": "2026-12-14",
+  "completed_at": "2026-12-15T12:50:39.165361+00:00",
+  "latest_date": "2026-12-15",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -47,43 +58,43 @@
   "fallback_image_count": 8,
   "fallback_images": [
     {
-      "article_id": "aac7bcdef3bb72e093",
-      "title": "National menopause medication shortage leaves Manitoba patients counting patches, seeking alternatives",
+      "article_id": "58c8afb259ba8db510",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "6c66d375e0a3d292bf",
-      "title": "Canadian Parks and Wilderness Society mass resignation in Quebec leads to greenwashing questions",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "8c06a8d72e0b18550e",
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "bcbc6862222feaa0d0",
-      "title": "What a bygone era of rum says about N.L. — then and now",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "c56aac1be1a416ff22",
-      "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+      "article_id": "e563a791099c008f5c",
+      "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "699e242a0fa142f720",
-      "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
+      "article_id": "9956dbeeb448197fb3",
+      "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "ab617e82e234b640df",
+      "title": "N.L. photographer meets emperor penguins on 'totally magical' Antarctic expedition",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "56aa1a62c5a96a65d3",
+      "title": "Gale Warning issued December 15 at 3:42AM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "452aecbe63b84cbbee",
+      "title": "Watching for Danielle Smith's pivot to the 2027 election, just like she did in 2023",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "524cf77ca2858c9e09",
+      "title": "Sending a Parcel",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "b51d2e831101e8f13c",
-      "title": "A Phone Call from the Driver",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "1726136a1b2dc96430",
-      "title": "The Lunch Box",
+      "article_id": "2eff9e592a3dae1f7e",
+      "title": "A Low Phone Battery",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
