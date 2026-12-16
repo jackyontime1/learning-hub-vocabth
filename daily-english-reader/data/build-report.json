@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-15T12:44:44.586932+00:00",
-  "expected_toronto_date": "2026-12-15",
+  "started_at": "2026-12-16T07:44:43.815928+00:00",
+  "expected_toronto_date": "2026-12-16",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -18,28 +18,27 @@
   "schema_version": 10,
   "candidate_rejections": [
     {
-      "article_id": "7a23952de0fe23cb33",
-      "title": "Small Craft Advisory issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 7a23952de0fe23cb33"
+      "article_id": "c20827d1249fce1e87",
+      "title": "Charges refiled against actor Timothy Busfield accusing him of sexual contact with a child",
+      "provider": "CBC News",
+      "level": "C1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article c20827d1249fce1e87"
     }
   ],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 2,
+    "nllb_retries": 3,
     "quality_failures": 1,
     "rejection_reasons": {
-      "missing-number:7": 2,
-      "repeated-word-run": 1,
-      "repeated-2-gram": 1,
-      "repeated-3-gram": 1
+      "repeated-junk-string": 2,
+      "missing-month:January": 1,
+      "missing-number:2024": 1
     }
   },
-  "completed_at": "2026-12-15T12:50:39.165361+00:00",
-  "latest_date": "2026-12-15",
+  "completed_at": "2026-12-16T07:51:53.061553+00:00",
+  "latest_date": "2026-12-16",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -55,16 +54,21 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 8,
+  "fallback_image_count": 9,
   "fallback_images": [
     {
-      "article_id": "58c8afb259ba8db510",
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "article_id": "a9542096d05ff6f685",
+      "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "e563a791099c008f5c",
-      "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+      "article_id": "c87345f0381e4ee066",
+      "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "1430bbd03d1bce3243",
+      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
       "reason": "No usable free image candidate"
     },
     {
@@ -73,28 +77,28 @@
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "ab617e82e234b640df",
-      "title": "N.L. photographer meets emperor penguins on 'totally magical' Antarctic expedition",
+      "article_id": "0dab1e556597fd693f",
+      "title": "Wildfires, record-breaking rainfall and heat waves: The top 10 weather events of 2026",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "56aa1a62c5a96a65d3",
-      "title": "Gale Warning issued December 15 at 3:42AM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
+      "article_id": "c0b4c54c7749df291f",
+      "title": "Canadian Epstein survivor wants more files released to 'connect all of these dots' around powerful abusers",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "452aecbe63b84cbbee",
-      "title": "Watching for Danielle Smith's pivot to the 2027 election, just like she did in 2023",
+      "article_id": "36d921127da3aabf83",
+      "title": "Leaving a Phone for Repair",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "524cf77ca2858c9e09",
-      "title": "Sending a Parcel",
+      "article_id": "31de10adb58c133264",
+      "title": "Meeting a New Neighbor",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "2eff9e592a3dae1f7e",
-      "title": "A Low Phone Battery",
+      "article_id": "311d6312272c648c1a",
+      "title": "Laundry Before the Rain",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
