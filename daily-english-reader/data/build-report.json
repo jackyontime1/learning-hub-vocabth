@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "started_at": "2026-12-16T07:44:43.815928+00:00",
+  "started_at": "2026-12-16T23:07:04.172813+00:00",
   "expected_toronto_date": "2026-12-16",
   "free_only": true,
   "demo_mode": false,
@@ -18,26 +18,28 @@
   "schema_version": 10,
   "candidate_rejections": [
     {
-      "article_id": "c20827d1249fce1e87",
-      "title": "Charges refiled against actor Timothy Busfield accusing him of sexual contact with a child",
-      "provider": "CBC News",
-      "level": "C1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article c20827d1249fce1e87"
+      "article_id": "cd9bc9e870b0fe1fae",
+      "title": "Small Craft Advisory issued December 16 at 2:59PM PST until December 18 at 3:00PM PST by NWS Eureka CA",
+      "provider": "US National Weather Service",
+      "level": "B1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article cd9bc9e870b0fe1fae"
     }
   ],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 3,
+    "nllb_retries": 4,
     "quality_failures": 1,
     "rejection_reasons": {
-      "repeated-junk-string": 2,
-      "missing-month:January": 1,
-      "missing-number:2024": 1
+      "missing-number:3": 2,
+      "repeated-2-gram": 1,
+      "repeated-3-gram": 1,
+      "missing-number:2019": 1,
+      "unexpected-non-thai-script": 1
     }
   },
-  "completed_at": "2026-12-16T07:51:53.061553+00:00",
+  "completed_at": "2026-12-16T23:24:48.439272+00:00",
   "latest_date": "2026-12-16",
   "total_story_count": 70,
   "today_story_count": 10,
@@ -57,33 +59,33 @@
   "fallback_image_count": 9,
   "fallback_images": [
     {
-      "article_id": "a9542096d05ff6f685",
-      "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+      "article_id": "0b5fb13b2d7d5c8881",
+      "title": "A Vancouver escort was accused of extorting an NHL player. Court docs show a long trail of similar allegations",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "c87345f0381e4ee066",
-      "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "1430bbd03d1bce3243",
-      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+      "article_id": "c33edf8f5316439484",
+      "title": "Prince Harry and Meghan share relaxed family photo for the holidays",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "9956dbeeb448197fb3",
-      "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+      "article_id": "5af15080e055bb0ba1",
+      "title": "Unusual warm weather disrupts ski season, raises safety concerns in Jasper region",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "0dab1e556597fd693f",
-      "title": "Wildfires, record-breaking rainfall and heat waves: The top 10 weather events of 2026",
+      "article_id": "0ec4d6864da1ebdef5",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "c0b4c54c7749df291f",
-      "title": "Canadian Epstein survivor wants more files released to 'connect all of these dots' around powerful abusers",
+      "article_id": "a5199d9547986f4300",
+      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "afa28f1a50cb04d9a2",
+      "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
       "reason": "No usable free image candidate"
     },
     {
