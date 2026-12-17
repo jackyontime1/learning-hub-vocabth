@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-16T23:07:04.172813+00:00",
-  "expected_toronto_date": "2026-12-16",
+  "started_at": "2026-12-17T20:37:07.593901+00:00",
+  "expected_toronto_date": "2026-12-17",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -16,31 +16,17 @@
     "C1": 2
   },
   "schema_version": 10,
-  "candidate_rejections": [
-    {
-      "article_id": "cd9bc9e870b0fe1fae",
-      "title": "Small Craft Advisory issued December 16 at 2:59PM PST until December 18 at 3:00PM PST by NWS Eureka CA",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article cd9bc9e870b0fe1fae"
-    }
-  ],
+  "candidate_rejections": [],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 4,
-    "quality_failures": 1,
-    "rejection_reasons": {
-      "missing-number:3": 2,
-      "repeated-2-gram": 1,
-      "repeated-3-gram": 1,
-      "missing-number:2019": 1,
-      "unexpected-non-thai-script": 1
-    }
+    "nllb_retries": 0,
+    "quality_failures": 0,
+    "rejection_reasons": {}
   },
-  "completed_at": "2026-12-16T23:24:48.439272+00:00",
-  "latest_date": "2026-12-16",
+  "completed_at": "2026-12-17T20:45:24.947908+00:00",
+  "latest_date": "2026-12-17",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -56,11 +42,11 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 9,
+  "fallback_image_count": 5,
   "fallback_images": [
     {
-      "article_id": "0b5fb13b2d7d5c8881",
-      "title": "A Vancouver escort was accused of extorting an NHL player. Court docs show a long trail of similar allegations",
+      "article_id": "48b7509126ab1821f4",
+      "title": "Teacher in Chapleau, Ont., faces deportation after federal government declines work permit extension",
       "reason": "No usable free image candidate"
     },
     {
@@ -69,39 +55,19 @@
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "5af15080e055bb0ba1",
-      "title": "Unusual warm weather disrupts ski season, raises safety concerns in Jasper region",
+      "article_id": "422558091626e5f28c",
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "0ec4d6864da1ebdef5",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "a5199d9547986f4300",
-      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "article_id": "85e42d6435d9482d9b",
+      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
       "reason": "No usable free image candidate"
     },
     {
       "article_id": "afa28f1a50cb04d9a2",
       "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
       "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "36d921127da3aabf83",
-      "title": "Leaving a Phone for Repair",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "31de10adb58c133264",
-      "title": "Meeting a New Neighbor",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "311d6312272c648c1a",
-      "title": "Laundry Before the Rain",
-      "reason": "Selected image was unavailable: ValueError"
     }
   ]
 }
