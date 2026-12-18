@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-17T20:37:07.593901+00:00",
-  "expected_toronto_date": "2026-12-17",
+  "started_at": "2026-12-18T20:35:02.739582+00:00",
+  "expected_toronto_date": "2026-12-18",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -16,17 +16,42 @@
     "C1": 2
   },
   "schema_version": 10,
-  "candidate_rejections": [],
+  "candidate_rejections": [
+    {
+      "article_id": "d029507a591a0501d1",
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "provider": "BBC News",
+      "level": "B1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article d029507a591a0501d1"
+    },
+    {
+      "article_id": "6d749ce9b608232011",
+      "title": "Small Craft Advisory issued December 18 at 12:19PM PST until December 19 at 4:00AM PST by NWS Seattle WA",
+      "provider": "US National Weather Service",
+      "level": "B1",
+      "reason": "RuntimeError: Unable to produce 3 valid useful phrases for B1 reading"
+    },
+    {
+      "article_id": "d716a121e8718f7003",
+      "title": "'Walking soccer' keeps athletes on the field into old age",
+      "provider": "NPR",
+      "level": "C1",
+      "reason": "RuntimeError: Full Thai translation unavailable for article d716a121e8718f7003"
+    }
+  ],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 0,
-    "quality_failures": 0,
-    "rejection_reasons": {}
+    "nllb_retries": 2,
+    "quality_failures": 2,
+    "rejection_reasons": {
+      "missing-number:00,01": 2,
+      "missing-number:54": 2
+    }
   },
-  "completed_at": "2026-12-17T20:45:24.947908+00:00",
-  "latest_date": "2026-12-17",
+  "completed_at": "2026-12-18T20:52:24.404211+00:00",
+  "latest_date": "2026-12-18",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -42,32 +67,37 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 5,
+  "fallback_image_count": 6,
   "fallback_images": [
     {
-      "article_id": "48b7509126ab1821f4",
-      "title": "Teacher in Chapleau, Ont., faces deportation after federal government declines work permit extension",
+      "article_id": "35b7d02b69ae805044",
+      "title": "Why a military healthcare program is denying histotripsy, a new liver tumor treatment",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "c33edf8f5316439484",
-      "title": "Prince Harry and Meghan share relaxed family photo for the holidays",
+      "article_id": "50fd13092f873ea40a",
+      "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "422558091626e5f28c",
-      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "article_id": "ee18ac6aee1edfdbfc",
+      "title": "Small Craft Advisory issued December 18 at 12:19PM PST until December 19 at 7:00PM PST by NWS Seattle WA",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "85e42d6435d9482d9b",
-      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-      "reason": "No usable free image candidate"
+      "article_id": "3f964e464581e5ab62",
+      "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+      "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "afa28f1a50cb04d9a2",
-      "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
-      "reason": "No usable free image candidate"
+      "article_id": "78a744803a38321d38",
+      "title": "How does parental leave affect consumption habits?",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "9c5edec46cf77ba1f7",
+      "title": "How to manage stress over the holidays?",
+      "reason": "Selected image was unavailable: ValueError"
     }
   ]
 }
