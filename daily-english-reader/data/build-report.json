@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-18T20:35:02.739582+00:00",
-  "expected_toronto_date": "2026-12-18",
+  "started_at": "2026-12-19T19:52:49.940271+00:00",
+  "expected_toronto_date": "2026-12-19",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -18,40 +18,25 @@
   "schema_version": 10,
   "candidate_rejections": [
     {
-      "article_id": "d029507a591a0501d1",
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "provider": "BBC News",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article d029507a591a0501d1"
-    },
-    {
-      "article_id": "6d749ce9b608232011",
-      "title": "Small Craft Advisory issued December 18 at 12:19PM PST until December 19 at 4:00AM PST by NWS Seattle WA",
+      "article_id": "91212d851326795844",
+      "title": "Small Craft Advisory issued December 19 at 2:51PM EST until December 21 at 7:00AM EST by NWS Gaylord MI",
       "provider": "US National Weather Service",
       "level": "B1",
       "reason": "RuntimeError: Unable to produce 3 valid useful phrases for B1 reading"
-    },
-    {
-      "article_id": "d716a121e8718f7003",
-      "title": "'Walking soccer' keeps athletes on the field into old age",
-      "provider": "NPR",
-      "level": "C1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article d716a121e8718f7003"
     }
   ],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 2,
-    "quality_failures": 2,
+    "nllb_retries": 1,
+    "quality_failures": 0,
     "rejection_reasons": {
-      "missing-number:00,01": 2,
-      "missing-number:54": 2
+      "missing-number:2024": 1
     }
   },
-  "completed_at": "2026-12-18T20:52:24.404211+00:00",
-  "latest_date": "2026-12-18",
+  "completed_at": "2026-12-19T20:04:20.520891+00:00",
+  "latest_date": "2026-12-19",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -67,27 +52,27 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 6,
+  "fallback_image_count": 7,
   "fallback_images": [
     {
-      "article_id": "35b7d02b69ae805044",
-      "title": "Why a military healthcare program is denying histotripsy, a new liver tumor treatment",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "50fd13092f873ea40a",
-      "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "ee18ac6aee1edfdbfc",
-      "title": "Small Craft Advisory issued December 18 at 12:19PM PST until December 19 at 7:00PM PST by NWS Seattle WA",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "3f964e464581e5ab62",
-      "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+      "article_id": "a9cbdf8410dda75349",
+      "title": "Consumer expert Katie Thomas on what holiday spending says about the economy",
       "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "17385cd8e3cd6e36dc",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "943f16a09fa0c5989e",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "467488bc6178f5cf35",
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "reason": "No usable free image candidate"
     },
     {
       "article_id": "78a744803a38321d38",
@@ -98,6 +83,11 @@
       "article_id": "9c5edec46cf77ba1f7",
       "title": "How to manage stress over the holidays?",
       "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "ee76b17ba5efd249c8",
+      "title": "Returning the Wrong Shirt",
+      "reason": "No usable free image candidate"
     }
   ]
 }

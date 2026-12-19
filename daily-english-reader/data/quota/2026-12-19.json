@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-18",
+  "date": "2026-12-19",
   "providers": {
     "rss_cbc-news-canada": {
       "enabled": true,
       "attempted": true,
-      "selected_count": 1,
-      "skipped_count": 19,
+      "selected_count": 0,
+      "skipped_count": 17,
       "request_count": 1,
       "success_count": 1,
       "error_count": 0,
@@ -14,17 +14,17 @@
       "disabled": false,
       "disabled_reason": "",
       "cooldown_until": "",
-      "last_success": "2026-11-18T22:58:37.057848+00:00",
+      "last_success": "2026-12-19T19:52:50.641966+00:00",
       "last_error": "",
       "skip_reasons": {
-        "not selected for daily edition": 19
+        "not selected for daily edition": 17
       }
     },
     "rss_cbc-news-world": {
       "enabled": true,
       "attempted": true,
-      "selected_count": 0,
-      "skipped_count": 19,
+      "selected_count": 1,
+      "skipped_count": 17,
       "request_count": 1,
       "success_count": 1,
       "error_count": 0,
@@ -33,17 +33,18 @@
       "disabled": false,
       "disabled_reason": "",
       "cooldown_until": "",
-      "last_success": "2026-11-18T22:58:37.105812+00:00",
+      "last_success": "2026-12-19T19:52:50.674657+00:00",
       "last_error": "",
       "skip_reasons": {
-        "not selected for daily edition": 19
+        "source older than 48 hours": 7,
+        "not selected for daily edition": 10
       }
     },
     "rss_cbc-news-business": {
       "enabled": true,
       "attempted": true,
       "selected_count": 0,
-      "skipped_count": 19,
+      "skipped_count": 20,
       "request_count": 1,
       "success_count": 1,
       "error_count": 0,
@@ -52,19 +53,19 @@
       "disabled": false,
       "disabled_reason": "",
       "cooldown_until": "",
-      "last_success": "2026-11-18T22:58:37.198861+00:00",
+      "last_success": "2026-12-19T19:52:50.698826+00:00",
       "last_error": "",
       "skip_reasons": {
-        "duplicate article": 2,
-        "source older than 48 hours": 10,
-        "not selected for daily edition": 7
+        "duplicate article": 1,
+        "source older than 48 hours": 18,
+        "not selected for daily edition": 1
       }
     },
     "rss_bbc-news-world": {
       "enabled": true,
       "attempted": true,
       "selected_count": 1,
-      "skipped_count": 26,
+      "skipped_count": 15,
       "request_count": 1,
       "success_count": 1,
       "error_count": 0,
@@ -73,17 +74,18 @@
       "disabled": false,
       "disabled_reason": "",
       "cooldown_until": "",
-      "last_success": "2026-11-18T22:58:37.403472+00:00",
+      "last_success": "2026-12-19T19:52:50.876608+00:00",
       "last_error": "",
       "skip_reasons": {
-        "not selected for daily edition": 26
+        "source older than 48 hours": 2,
+        "not selected for daily edition": 13
       }
     },
     "rss_bbc-news-technology": {
       "enabled": true,
       "attempted": true,
-      "selected_count": 0,
-      "skipped_count": 9,
+      "selected_count": 1,
+      "skipped_count": 5,
       "request_count": 1,
       "success_count": 1,
       "error_count": 0,
@@ -92,18 +94,18 @@
       "disabled": false,
       "disabled_reason": "",
       "cooldown_until": "",
-      "last_success": "2026-11-18T22:58:37.549900+00:00",
+      "last_success": "2026-12-19T19:52:51.032285+00:00",
       "last_error": "",
       "skip_reasons": {
-        "duplicate article": 4,
-        "not selected for daily edition": 5
+        "source older than 48 hours": 3,
+        "not selected for daily edition": 2
       }
     },
     "rss_bbc-news-science": {
       "enabled": true,
       "attempted": true,
       "selected_count": 0,
-      "skipped_count": 22,
+      "skipped_count": 18,
       "request_count": 1,
       "success_count": 1,
       "error_count": 0,
@@ -112,58 +114,18 @@
       "disabled": false,
       "disabled_reason": "",
       "cooldown_until": "",
-      "last_success": "2026-11-18T22:58:37.704210+00:00",
+      "last_success": "2026-12-19T19:52:51.175192+00:00",
       "last_error": "",
       "skip_reasons": {
-        "duplicate article": 6,
-        "source older than 48 hours": 8,
-        "not selected for daily edition": 8
+        "source older than 48 hours": 15,
+        "duplicate article": 2,
+        "not selected for daily edition": 1
       }
     },
     "rss_npr-world": {
       "enabled": true,
       "attempted": true,
-      "selected_count": 1,
-      "skipped_count": 8,
-      "request_count": 1,
-      "success_count": 1,
-      "error_count": 0,
-      "requests": 1,
-      "errors": 0,
-      "disabled": false,
-      "disabled_reason": "",
-      "cooldown_until": "",
-      "last_success": "2026-11-18T22:58:37.802069+00:00",
-      "last_error": "",
-      "skip_reasons": {
-        "not selected for daily edition": 8
-      }
-    },
-    "rss_npr-business": {
-      "enabled": true,
-      "attempted": true,
-      "selected_count": 1,
-      "skipped_count": 8,
-      "request_count": 1,
-      "success_count": 1,
-      "error_count": 0,
-      "requests": 1,
-      "errors": 0,
-      "disabled": false,
-      "disabled_reason": "",
-      "cooldown_until": "",
-      "last_success": "2026-11-18T22:58:37.839899+00:00",
-      "last_error": "",
-      "skip_reasons": {
-        "duplicate article": 1,
-        "source older than 48 hours": 3,
-        "not selected for daily edition": 4
-      }
-    },
-    "rss_npr-health": {
-      "enabled": true,
-      "attempted": true,
-      "selected_count": 1,
+      "selected_count": 0,
       "skipped_count": 10,
       "request_count": 1,
       "success_count": 1,
@@ -173,12 +135,53 @@
       "disabled": false,
       "disabled_reason": "",
       "cooldown_until": "",
-      "last_success": "2026-11-18T22:58:37.899832+00:00",
+      "last_success": "2026-12-19T19:52:51.265359+00:00",
       "last_error": "",
       "skip_reasons": {
         "source older than 48 hours": 3,
-        "candidate rejected: RuntimeError: Full Thai translation unavailable for article 019e8928cbd434c2af": 1,
-        "not selected for daily edition": 6
+        "not selected for daily edition": 7
+      }
+    },
+    "rss_npr-business": {
+      "enabled": true,
+      "attempted": true,
+      "selected_count": 2,
+      "skipped_count": 8,
+      "request_count": 1,
+      "success_count": 1,
+      "error_count": 0,
+      "requests": 1,
+      "errors": 0,
+      "disabled": false,
+      "disabled_reason": "",
+      "cooldown_until": "",
+      "last_success": "2026-12-19T19:52:51.295332+00:00",
+      "last_error": "",
+      "skip_reasons": {
+        "duplicate article": 1,
+        "source older than 48 hours": 5,
+        "not selected for daily edition": 2
+      }
+    },
+    "rss_npr-health": {
+      "enabled": true,
+      "attempted": true,
+      "selected_count": 1,
+      "skipped_count": 9,
+      "request_count": 1,
+      "success_count": 1,
+      "error_count": 0,
+      "requests": 1,
+      "errors": 0,
+      "disabled": false,
+      "disabled_reason": "",
+      "cooldown_until": "",
+      "last_success": "2026-12-19T19:52:51.333015+00:00",
+      "last_error": "",
+      "skip_reasons": {
+        "duplicate article": 1,
+        "source older than 48 hours": 6,
+        "not selected for daily edition": 2
       }
     },
     "currents": {
@@ -219,20 +222,18 @@
       "enabled": true,
       "attempted": true,
       "selected_count": 0,
-      "skipped_count": 3,
+      "skipped_count": 0,
       "request_count": 1,
-      "success_count": 1,
-      "error_count": 0,
+      "success_count": 0,
+      "error_count": 1,
       "requests": 1,
-      "errors": 0,
+      "errors": 1,
       "disabled": false,
       "disabled_reason": "",
-      "cooldown_until": "",
-      "last_success": "2026-11-18T22:58:43.048459+00:00",
-      "last_error": "",
-      "skip_reasons": {
-        "source older than 48 hours": 3
-      }
+      "cooldown_until": "2026-12-19T20:23:05.534526+00:00",
+      "last_success": "",
+      "last_error": "server: HTTP 503",
+      "skip_reasons": {}
     },
     "nws": {
       "enabled": true,
@@ -247,7 +248,7 @@
       "disabled": false,
       "disabled_reason": "",
       "cooldown_until": "",
-      "last_success": "2026-11-18T22:58:43.607558+00:00",
+      "last_success": "2026-12-19T19:53:07.004822+00:00",
       "last_error": "",
       "skip_reasons": {}
     },
@@ -264,7 +265,7 @@
       "disabled": false,
       "disabled_reason": "",
       "cooldown_until": "",
-      "last_success": "2026-11-18T22:58:43.719739+00:00",
+      "last_success": "2026-12-19T19:53:07.107795+00:00",
       "last_error": "",
       "skip_reasons": {
         "source older than 48 hours": 1,
@@ -274,8 +275,8 @@
     "arxiv": {
       "enabled": true,
       "attempted": true,
-      "selected_count": 2,
-      "skipped_count": 10,
+      "selected_count": 0,
+      "skipped_count": 12,
       "request_count": 1,
       "success_count": 1,
       "error_count": 0,
@@ -284,10 +285,10 @@
       "disabled": false,
       "disabled_reason": "",
       "cooldown_until": "",
-      "last_success": "2026-11-18T22:58:44.032228+00:00",
+      "last_success": "2026-12-19T19:53:07.988001+00:00",
       "last_error": "",
       "skip_reasons": {
-        "not selected for daily edition": 10
+        "source older than 48 hours": 12
       }
     },
     "practice_story": {
@@ -310,18 +311,18 @@
     "openverse": {
       "enabled": true,
       "attempted": true,
-      "selected_count": 1,
+      "selected_count": 3,
       "skipped_count": 0,
-      "request_count": 10,
-      "success_count": 9,
-      "error_count": 1,
-      "requests": 10,
-      "errors": 1,
+      "request_count": 8,
+      "success_count": 8,
+      "error_count": 0,
+      "requests": 8,
+      "errors": 0,
       "disabled": false,
       "disabled_reason": "",
       "cooldown_until": "",
-      "last_success": "2026-11-18T23:04:41.197149+00:00",
-      "last_error": "network: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "last_success": "2026-12-19T20:04:18.046246+00:00",
+      "last_error": "",
       "skip_reasons": {}
     },
     "commons": {
@@ -329,15 +330,15 @@
       "attempted": true,
       "selected_count": 0,
       "skipped_count": 0,
-      "request_count": 10,
-      "success_count": 10,
+      "request_count": 8,
+      "success_count": 8,
       "error_count": 0,
-      "requests": 10,
+      "requests": 8,
       "errors": 0,
       "disabled": false,
       "disabled_reason": "",
       "cooldown_until": "",
-      "last_success": "2026-11-18T23:04:41.502546+00:00",
+      "last_success": "2026-12-19T20:04:18.748007+00:00",
       "last_error": "",
       "skip_reasons": {}
     },
@@ -362,7 +363,7 @@
       "enabled": true,
       "attempted": false,
       "selected_count": 0,
-      "skipped_count": 9,
+      "skipped_count": 5,
       "request_count": 0,
       "success_count": 0,
       "error_count": 0,
@@ -374,8 +375,8 @@
       "last_success": "",
       "last_error": "",
       "skip_reasons": {
-        "Selected image was unavailable: ValueError": 5,
-        "No usable free image candidate": 4
+        "No usable free image candidate": 4,
+        "Selected image was unavailable: ValueError": 1
       }
     },
     "us-national-weather-service": {
@@ -394,7 +395,7 @@
       "last_success": "",
       "last_error": "",
       "skip_reasons": {
-        "candidate rejected: RuntimeError: Unable to produce 3 valid useful phrases for B2 reading": 1,
+        "candidate rejected: RuntimeError: Unable to produce 3 valid useful phrases for B1 reading": 1,
         "not selected for daily edition": 9
       }
     }
