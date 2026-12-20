@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-19T19:52:49.940271+00:00",
-  "expected_toronto_date": "2026-12-19",
+  "started_at": "2026-12-20T20:09:08.678575+00:00",
+  "expected_toronto_date": "2026-12-20",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -18,11 +18,11 @@
   "schema_version": 10,
   "candidate_rejections": [
     {
-      "article_id": "91212d851326795844",
-      "title": "Small Craft Advisory issued December 19 at 2:51PM EST until December 21 at 7:00AM EST by NWS Gaylord MI",
-      "provider": "US National Weather Service",
+      "article_id": "338b64c4b78a847ce9",
+      "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
+      "provider": "NPR",
       "level": "B1",
-      "reason": "RuntimeError: Unable to produce 3 valid useful phrases for B1 reading"
+      "reason": "RuntimeError: Full Thai translation unavailable for article 338b64c4b78a847ce9"
     }
   ],
   "practice_story_count": 4,
@@ -30,13 +30,13 @@
   "translation_quality": {
     "cache_rejections": 0,
     "nllb_retries": 1,
-    "quality_failures": 0,
+    "quality_failures": 1,
     "rejection_reasons": {
-      "missing-number:2024": 1
+      "missing-unit:\\bdollars?\\b|[$]": 2
     }
   },
-  "completed_at": "2026-12-19T20:04:20.520891+00:00",
-  "latest_date": "2026-12-19",
+  "completed_at": "2026-12-20T20:12:40.468572+00:00",
+  "latest_date": "2026-12-20",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -52,42 +52,47 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 7,
+  "fallback_image_count": 8,
   "fallback_images": [
     {
-      "article_id": "a9cbdf8410dda75349",
-      "title": "Consumer expert Katie Thomas on what holiday spending says about the economy",
+      "article_id": "53fa8febaf1c38ea6b",
+      "title": "Home invasions, guns-for-hire and cops in handcuffs: Toronto's police chief on the force's dramatic year",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "23bc2df81088123d23",
+      "title": "Flight headed to Aklavik, N.W.T., to fix power after 2-day outage",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "e30b88f66f6edd21db",
+      "title": "Clicking 'no tip' more often? You're not alone, survey finds",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "26087d20b1fc52c1d4",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "9e3027e9394c52606c",
+      "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "313bd1f18a6b37b1de",
+      "title": "AI toys and why child development experts are concerned about them",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "e24db74a895c4c18e9",
+      "title": "Checking a Bank Transfer",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "17385cd8e3cd6e36dc",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "943f16a09fa0c5989e",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "467488bc6178f5cf35",
-      "title": "A little boy's thank you letter takes this Indian film to Oscars",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "78a744803a38321d38",
-      "title": "How does parental leave affect consumption habits?",
+      "article_id": "6da943c025a811c86d",
+      "title": "The Bus Card",
       "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "9c5edec46cf77ba1f7",
-      "title": "How to manage stress over the holidays?",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "ee76b17ba5efd249c8",
-      "title": "Returning the Wrong Shirt",
-      "reason": "No usable free image candidate"
     }
   ]
 }
