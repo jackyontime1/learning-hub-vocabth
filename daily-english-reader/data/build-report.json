@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-22T21:31:39.173347+00:00",
-  "expected_toronto_date": "2026-12-22",
+  "started_at": "2026-12-23T21:23:44.512956+00:00",
+  "expected_toronto_date": "2026-12-23",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -18,27 +18,27 @@
   "schema_version": 10,
   "candidate_rejections": [
     {
-      "article_id": "73075ba82a354ffbf4",
-      "title": "Severe Thunderstorm Warning issued December 22 at 3:30PM CST until December 22 at 4:00PM CST by NWS Amarillo TX",
-      "provider": "US National Weather Service",
-      "level": "B1",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 73075ba82a354ffbf4"
+      "article_id": "9a645ccd3cb400a99d",
+      "title": "SpaceX completes first full recovery of Starship rocket",
+      "provider": "BBC News",
+      "level": "B2",
+      "reason": "RuntimeError: Unable to produce 3 valid useful phrases for B2 reading"
     }
   ],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 3,
-    "quality_failures": 1,
+    "nllb_retries": 1,
+    "quality_failures": 0,
     "rejection_reasons": {
-      "missing-number:3:30,60": 1,
-      "missing-number:3:30": 1,
-      "repeated-junk-string": 2
+      "repeated-word-run": 1,
+      "repeated-2-gram": 1,
+      "repeated-3-gram": 1
     }
   },
-  "completed_at": "2026-12-22T21:50:30.199942+00:00",
-  "latest_date": "2026-12-22",
+  "completed_at": "2026-12-23T21:26:43.776656+00:00",
+  "latest_date": "2026-12-23",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -54,26 +54,26 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 8,
+  "fallback_image_count": 10,
   "fallback_images": [
     {
-      "article_id": "69f0bd8e7969a3bbf9",
-      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "article_id": "f44449ba90fa4c794a",
+      "title": "8 deaths in 1 day on northern Ontario highways prompt calls for urgent action",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "1e82902f19b2902027",
+      "title": "Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "02e6c22b1ab5582088",
-      "title": "Democrats outraged by Trump plan to buy Red Cross building in D.C. for presidential library",
-      "reason": "Selected image was unavailable: ValueError"
+      "article_id": "f7894144665622abc1",
+      "title": "Dog owners beware: experts say warm weather is extending tick season",
+      "reason": "No usable free image candidate"
     },
     {
       "article_id": "84a7fc097514136a6a",
       "title": "India bans foreigners from joining anti-government protests",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "e023d9447b240bbc99",
-      "title": "Signals and Limits of Black-Box Text Watermark Detection",
       "reason": "No usable free image candidate"
     },
     {
@@ -82,19 +82,29 @@
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "96918b26a1552bf0e0",
-      "title": "Severe Thunderstorm Warning issued December 22 at 3:29PM CST until December 22 at 3:45PM CST by NWS Lubbock TX",
+      "article_id": "80bc1037e6dd1d350e",
+      "title": "Tornado Warning issued December 23 at 4:23PM EST until December 23 at 4:45PM EST by NWS Tallahassee FL",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "fce7ff78b39ebeeca4",
-      "title": "A Phone Call from the Driver",
+      "article_id": "8ac6e6c709f52fabda",
+      "title": "Changing a Train Ticket",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "057951104c156c5f02",
+      "title": "Sending a Parcel",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "bb6735d232e0dff444",
-      "title": "A Low Phone Battery",
+      "article_id": "4e486486dac1f893d1",
+      "title": "Meeting a New Neighbor",
       "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "463e86d2175151ce07",
+      "title": "Laundry Before the Rain",
+      "reason": "No usable free image candidate"
     }
   ]
 }
