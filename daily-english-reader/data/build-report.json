@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-23T21:23:44.512956+00:00",
-  "expected_toronto_date": "2026-12-23",
+  "started_at": "2026-12-24T21:20:41.979973+00:00",
+  "expected_toronto_date": "2026-12-24",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -16,29 +16,20 @@
     "C1": 2
   },
   "schema_version": 10,
-  "candidate_rejections": [
-    {
-      "article_id": "9a645ccd3cb400a99d",
-      "title": "SpaceX completes first full recovery of Starship rocket",
-      "provider": "BBC News",
-      "level": "B2",
-      "reason": "RuntimeError: Unable to produce 3 valid useful phrases for B2 reading"
-    }
-  ],
+  "candidate_rejections": [],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 1,
+    "nllb_retries": 2,
     "quality_failures": 0,
     "rejection_reasons": {
-      "repeated-word-run": 1,
-      "repeated-2-gram": 1,
-      "repeated-3-gram": 1
+      "repeated-junk-string": 1,
+      "excessive-english-leakage": 1
     }
   },
-  "completed_at": "2026-12-23T21:26:43.776656+00:00",
-  "latest_date": "2026-12-23",
+  "completed_at": "2026-12-24T21:34:59.616809+00:00",
+  "latest_date": "2026-12-24",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -54,56 +45,36 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 10,
+  "fallback_image_count": 6,
   "fallback_images": [
     {
-      "article_id": "f44449ba90fa4c794a",
-      "title": "8 deaths in 1 day on northern Ontario highways prompt calls for urgent action",
+      "article_id": "2544ae71c7834b180f",
+      "title": "Rip Current Statement issued December 24 at 5:19PM AST until December 27 at 6:00PM AST by NWS San Juan PR",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "1e82902f19b2902027",
-      "title": "Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "f7894144665622abc1",
-      "title": "Dog owners beware: experts say warm weather is extending tick season",
+      "article_id": "93931977a3eb670543",
+      "title": "Coastal Flood Advisory issued December 24 at 5:19PM AST until December 26 at 6:00PM AST by NWS San Juan PR",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "84a7fc097514136a6a",
-      "title": "India bans foreigners from joining anti-government protests",
+      "article_id": "90c869dccbb290ca96",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "9887d011c9af7af5a5",
-      "title": "As famine looms, the people of the world's youngest nation are losing hope",
+      "article_id": "175c4a4fd3058d957a",
+      "title": "Alberta gov't says more system outages possible; NDP calls for more accountability from province",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "80bc1037e6dd1d350e",
-      "title": "Tornado Warning issued December 23 at 4:23PM EST until December 23 at 4:45PM EST by NWS Tallahassee FL",
+      "article_id": "c4ea3e02b420296880",
+      "title": "How to see the year's biggest supermoon just before Christmas",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "8ac6e6c709f52fabda",
-      "title": "Changing a Train Ticket",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "057951104c156c5f02",
-      "title": "Sending a Parcel",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "4e486486dac1f893d1",
-      "title": "Meeting a New Neighbor",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "463e86d2175151ce07",
-      "title": "Laundry Before the Rain",
+      "article_id": "80f03d3c595dc6376b",
+      "title": "Leaving a Phone for Repair",
       "reason": "No usable free image candidate"
     }
   ]
