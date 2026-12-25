@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-24T21:20:41.979973+00:00",
-  "expected_toronto_date": "2026-12-24",
+  "started_at": "2026-12-25T21:22:14.624855+00:00",
+  "expected_toronto_date": "2026-12-25",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -21,15 +21,12 @@
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 2,
+    "nllb_retries": 0,
     "quality_failures": 0,
-    "rejection_reasons": {
-      "repeated-junk-string": 1,
-      "excessive-english-leakage": 1
-    }
+    "rejection_reasons": {}
   },
-  "completed_at": "2026-12-24T21:34:59.616809+00:00",
-  "latest_date": "2026-12-24",
+  "completed_at": "2026-12-25T21:33:03.023780+00:00",
+  "latest_date": "2026-12-25",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -45,36 +42,31 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 6,
+  "fallback_image_count": 5,
   "fallback_images": [
     {
-      "article_id": "2544ae71c7834b180f",
-      "title": "Rip Current Statement issued December 24 at 5:19PM AST until December 27 at 6:00PM AST by NWS San Juan PR",
+      "article_id": "954d109f60dd31af99",
+      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "93931977a3eb670543",
-      "title": "Coastal Flood Advisory issued December 24 at 5:19PM AST until December 26 at 6:00PM AST by NWS San Juan PR",
+      "article_id": "df9e4af04d5d5bf484",
+      "title": "Some AI creators seek legitimacy as Canadian musicians fight for their livelihoods",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "90c869dccbb290ca96",
-      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "article_id": "c70f28a8ac96a872f1",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "175c4a4fd3058d957a",
-      "title": "Alberta gov't says more system outages possible; NDP calls for more accountability from province",
+      "article_id": "409518fdbe847d4409",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "c4ea3e02b420296880",
-      "title": "How to see the year's biggest supermoon just before Christmas",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "80f03d3c595dc6376b",
-      "title": "Leaving a Phone for Repair",
+      "article_id": "127e9effb2077734da",
+      "title": "Cases of flu, COVID and RSV are rising. What you need to know",
       "reason": "No usable free image candidate"
     }
   ]
