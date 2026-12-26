@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-25T21:22:14.624855+00:00",
-  "expected_toronto_date": "2026-12-25",
+  "started_at": "2026-12-26T20:11:30.148825+00:00",
+  "expected_toronto_date": "2026-12-26",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -21,12 +21,17 @@
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 0,
+    "nllb_retries": 3,
     "quality_failures": 0,
-    "rejection_reasons": {}
+    "rejection_reasons": {
+      "repeated-junk-string": 2,
+      "repeated-word-run": 1,
+      "repeated-2-gram": 1,
+      "repeated-3-gram": 1
+    }
   },
-  "completed_at": "2026-12-25T21:33:03.023780+00:00",
-  "latest_date": "2026-12-25",
+  "completed_at": "2026-12-26T20:19:17.708024+00:00",
+  "latest_date": "2026-12-26",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -42,32 +47,42 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 5,
+  "fallback_image_count": 7,
   "fallback_images": [
     {
-      "article_id": "954d109f60dd31af99",
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "article_id": "0a74b133e1410f4014",
+      "title": "Coastal Flood Advisory issued December 26 at 4:05PM AST until December 27 at 12:00AM AST by NWS San Juan PR",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "df9e4af04d5d5bf484",
-      "title": "Some AI creators seek legitimacy as Canadian musicians fight for their livelihoods",
+      "article_id": "1d77c6de04f0a58a45",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "0fd89f9d56b8af0a5f",
+      "title": "Al Jazeera network banned from operating in Pakistan",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "c70f28a8ac96a872f1",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "409518fdbe847d4409",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "reason": "No usable free image candidate"
+      "article_id": "8b886be34cdce7e19f",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "reason": "Selected image was unavailable: ValueError"
     },
     {
       "article_id": "127e9effb2077734da",
       "title": "Cases of flu, COVID and RSV are rising. What you need to know",
       "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "c1739fca0c15711f7d",
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "42b89eb6f058473f8a",
+      "title": "Making a Clinic Appointment",
+      "reason": "Selected image was unavailable: ValueError"
     }
   ]
 }
