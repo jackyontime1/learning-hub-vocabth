@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-26T20:11:30.148825+00:00",
-  "expected_toronto_date": "2026-12-26",
+  "started_at": "2026-12-27T20:43:33.475535+00:00",
+  "expected_toronto_date": "2026-12-27",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -21,17 +21,14 @@
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 3,
+    "nllb_retries": 1,
     "quality_failures": 0,
     "rejection_reasons": {
-      "repeated-junk-string": 2,
-      "repeated-word-run": 1,
-      "repeated-2-gram": 1,
-      "repeated-3-gram": 1
+      "mojibake": 1
     }
   },
-  "completed_at": "2026-12-26T20:19:17.708024+00:00",
-  "latest_date": "2026-12-26",
+  "completed_at": "2026-12-27T20:53:17.233454+00:00",
+  "latest_date": "2026-12-27",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -47,22 +44,17 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 7,
+  "fallback_image_count": 8,
   "fallback_images": [
     {
-      "article_id": "0a74b133e1410f4014",
-      "title": "Coastal Flood Advisory issued December 26 at 4:05PM AST until December 27 at 12:00AM AST by NWS San Juan PR",
-      "reason": "No usable free image candidate"
-    },
-    {
-      "article_id": "1d77c6de04f0a58a45",
-      "title": "Bruce Willis' wife calls for US dementia registry",
+      "article_id": "50ddfd7bfd51cea032",
+      "title": "How Dawson City, Yukon, is trying to keep its night skies dark",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "0fd89f9d56b8af0a5f",
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "reason": "No usable free image candidate"
+      "article_id": "3cd5afaaaa295deef8",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "reason": "Selected image was unavailable: ValueError"
     },
     {
       "article_id": "8b886be34cdce7e19f",
@@ -70,8 +62,8 @@
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "127e9effb2077734da",
-      "title": "Cases of flu, COVID and RSV are rising. What you need to know",
+      "article_id": "fdc693f7e21b1abfdd",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
       "reason": "No usable free image candidate"
     },
     {
@@ -80,8 +72,18 @@
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "42b89eb6f058473f8a",
-      "title": "Making a Clinic Appointment",
+      "article_id": "9fa5831818baaf79cc",
+      "title": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "a739bffa20f761b81f",
+      "title": "Returning the Wrong Shirt",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "35ad750ae2488663b7",
+      "title": "The Bus Card",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
