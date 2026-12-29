@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-27T20:43:33.475535+00:00",
-  "expected_toronto_date": "2026-12-27",
+  "started_at": "2026-12-29T00:39:38.956007+00:00",
+  "expected_toronto_date": "2026-12-28",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -16,19 +16,33 @@
     "C1": 2
   },
   "schema_version": 10,
-  "candidate_rejections": [],
+  "candidate_rejections": [
+    {
+      "article_id": "3885cac18cc9f3e597",
+      "title": "Sask. residents still grappling with aftermath of spring, summer floods",
+      "provider": "CBC News",
+      "level": "B2",
+      "reason": "RuntimeError: Full Thai translation unavailable for article 3885cac18cc9f3e597"
+    }
+  ],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 1,
-    "quality_failures": 0,
+    "nllb_retries": 3,
+    "quality_failures": 1,
     "rejection_reasons": {
-      "mojibake": 1
+      "unexpected-non-thai-script": 2,
+      "repeated-word-run": 1,
+      "repeated-2-gram": 1,
+      "repeated-3-gram": 1,
+      "missing-number:2026": 1,
+      "repeated-junk-string": 1,
+      "missing-number:3": 1
     }
   },
-  "completed_at": "2026-12-27T20:53:17.233454+00:00",
-  "latest_date": "2026-12-27",
+  "completed_at": "2026-12-29T00:54:57.516303+00:00",
+  "latest_date": "2026-12-28",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -44,31 +58,31 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 8,
+  "fallback_image_count": 7,
   "fallback_images": [
     {
-      "article_id": "50ddfd7bfd51cea032",
-      "title": "How Dawson City, Yukon, is trying to keep its night skies dark",
+      "article_id": "2aac1da5a4928077ca",
+      "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "3cd5afaaaa295deef8",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "article_id": "7c4d5c49ab8e2f2459",
+      "title": "US northeast braces for another powerful winter storm",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "8b886be34cdce7e19f",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "article_id": "b77fc9e0663be697ee",
+      "title": "Christmas storm in N.B. caused heavy grocery-store losses in rural community",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "fdc693f7e21b1abfdd",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "article_id": "5712d2867b3294ee8a",
+      "title": "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "c1739fca0c15711f7d",
-      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "article_id": "a6442703a8789a9513",
+      "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
@@ -77,13 +91,8 @@
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "a739bffa20f761b81f",
-      "title": "Returning the Wrong Shirt",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "35ad750ae2488663b7",
-      "title": "The Bus Card",
+      "article_id": "e6216f9bec7db38775",
+      "title": "The Lunch Box",
       "reason": "Selected image was unavailable: ValueError"
     }
   ]
