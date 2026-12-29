@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-29T00:39:38.956007+00:00",
-  "expected_toronto_date": "2026-12-28",
+  "started_at": "2026-12-29T22:15:57.279722+00:00",
+  "expected_toronto_date": "2026-12-29",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -16,33 +16,19 @@
     "C1": 2
   },
   "schema_version": 10,
-  "candidate_rejections": [
-    {
-      "article_id": "3885cac18cc9f3e597",
-      "title": "Sask. residents still grappling with aftermath of spring, summer floods",
-      "provider": "CBC News",
-      "level": "B2",
-      "reason": "RuntimeError: Full Thai translation unavailable for article 3885cac18cc9f3e597"
-    }
-  ],
+  "candidate_rejections": [],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 3,
-    "quality_failures": 1,
+    "nllb_retries": 1,
+    "quality_failures": 0,
     "rejection_reasons": {
-      "unexpected-non-thai-script": 2,
-      "repeated-word-run": 1,
-      "repeated-2-gram": 1,
-      "repeated-3-gram": 1,
-      "missing-number:2026": 1,
-      "repeated-junk-string": 1,
-      "missing-number:3": 1
+      "missing-number:06": 1
     }
   },
-  "completed_at": "2026-12-29T00:54:57.516303+00:00",
-  "latest_date": "2026-12-28",
+  "completed_at": "2026-12-29T22:30:15.807809+00:00",
+  "latest_date": "2026-12-29",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -61,39 +47,39 @@
   "fallback_image_count": 7,
   "fallback_images": [
     {
-      "article_id": "2aac1da5a4928077ca",
-      "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "7c4d5c49ab8e2f2459",
-      "title": "US northeast braces for another powerful winter storm",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "b77fc9e0663be697ee",
-      "title": "Christmas storm in N.B. caused heavy grocery-store losses in rural community",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "5712d2867b3294ee8a",
-      "title": "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?",
+      "article_id": "be8bfeb1bbfde1f089",
+      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "a6442703a8789a9513",
-      "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+      "article_id": "24cacefbd1c3db9ee6",
+      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "9fa5831818baaf79cc",
-      "title": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
-      "reason": "Selected image was unavailable: ValueError"
+      "article_id": "2e98b6398489e39a0b",
+      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+      "reason": "No usable free image candidate"
     },
     {
-      "article_id": "e6216f9bec7db38775",
-      "title": "The Lunch Box",
-      "reason": "Selected image was unavailable: ValueError"
+      "article_id": "b0847f27984a5fbf97",
+      "title": "Singapore brings criminal charges against Megaspeed for alleged illegal transfer of Nvidia chips",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "2a17babfb2f847d4df",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "effba175ef4557b96a",
+      "title": "Thousands of New Brunswickers still without power after Monday night storm",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "15f6efe3aac7e2288c",
+      "title": "A Low Phone Battery",
+      "reason": "No usable free image candidate"
     }
   ]
 }
