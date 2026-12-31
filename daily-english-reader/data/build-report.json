@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-29T22:15:57.279722+00:00",
-  "expected_toronto_date": "2026-12-29",
+  "started_at": "2026-12-30T23:53:24.075502+00:00",
+  "expected_toronto_date": "2026-12-30",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -16,7 +16,15 @@
     "C1": 2
   },
   "schema_version": 10,
-  "candidate_rejections": [],
+  "candidate_rejections": [
+    {
+      "article_id": "b5e4dd3950f02d7235",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "provider": "BBC News",
+      "level": "B2",
+      "reason": "RuntimeError: Unable to produce 3 valid useful phrases for B2 reading"
+    }
+  ],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
@@ -24,11 +32,11 @@
     "nllb_retries": 1,
     "quality_failures": 0,
     "rejection_reasons": {
-      "missing-number:06": 1
+      "repeated-junk-string": 1
     }
   },
-  "completed_at": "2026-12-29T22:30:15.807809+00:00",
-  "latest_date": "2026-12-29",
+  "completed_at": "2026-12-31T00:09:45.091728+00:00",
+  "latest_date": "2026-12-30",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -44,41 +52,51 @@
     "easy_news": 2,
     "daily_life_practice_story": 4
   },
-  "fallback_image_count": 7,
+  "fallback_image_count": 9,
   "fallback_images": [
     {
-      "article_id": "be8bfeb1bbfde1f089",
-      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+      "article_id": "d2648a4598c639a225",
+      "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "24cacefbd1c3db9ee6",
-      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+      "article_id": "d64a5fef864c3e5ba4",
+      "title": "Snap to pay up to $500M US, overhaul platform in U.S. teen safety harm settlement",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "2e98b6398489e39a0b",
-      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+      "article_id": "66e5f3f153b4fde0f9",
+      "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "b0847f27984a5fbf97",
-      "title": "Singapore brings criminal charges against Megaspeed for alleged illegal transfer of Nvidia chips",
+      "article_id": "73fa8292ff5e0b0353",
+      "title": "Canada's men's World Cup squad is Canadian Press' top team for 2026 after historic run",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "e8335930c37033ec75",
+      "title": "Winter Weather Advisory issued December 30 at 6:51PM EST until December 30 at 7:00PM EST by NWS Caribou ME",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "2a17babfb2f847d4df",
-      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "article_id": "29d56fab852797c62a",
+      "title": "Winter Storm Warning issued December 30 at 6:51PM EST until December 30 at 7:00PM EST by NWS Caribou ME",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "effba175ef4557b96a",
-      "title": "Thousands of New Brunswickers still without power after Monday night storm",
+      "article_id": "fddd2cbe48966f8468",
+      "title": "A Phone Call from the Driver",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "15f6efe3aac7e2288c",
-      "title": "A Low Phone Battery",
+      "article_id": "f83f0718bca8830c6f",
+      "title": "Meeting a New Neighbor",
+      "reason": "Selected image was unavailable: ValueError"
+    },
+    {
+      "article_id": "8811028523026abc48",
+      "title": "Laundry Before the Rain",
       "reason": "No usable free image candidate"
     }
   ]
