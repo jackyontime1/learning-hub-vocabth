@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "started_at": "2026-12-30T23:53:24.075502+00:00",
-  "expected_toronto_date": "2026-12-30",
+  "started_at": "2026-12-31T21:54:43.472738+00:00",
+  "expected_toronto_date": "2026-12-31",
   "free_only": true,
   "demo_mode": false,
   "demo_fallback_blocked": true,
@@ -16,27 +16,17 @@
     "C1": 2
   },
   "schema_version": 10,
-  "candidate_rejections": [
-    {
-      "article_id": "b5e4dd3950f02d7235",
-      "title": "'Fireball' meteor shower to end the year and start 2027",
-      "provider": "BBC News",
-      "level": "B2",
-      "reason": "RuntimeError: Unable to produce 3 valid useful phrases for B2 reading"
-    }
-  ],
+  "candidate_rejections": [],
   "practice_story_count": 4,
   "practice_fallback_count": 0,
   "translation_quality": {
     "cache_rejections": 0,
-    "nllb_retries": 1,
+    "nllb_retries": 0,
     "quality_failures": 0,
-    "rejection_reasons": {
-      "repeated-junk-string": 1
-    }
+    "rejection_reasons": {}
   },
-  "completed_at": "2026-12-31T00:09:45.091728+00:00",
-  "latest_date": "2026-12-30",
+  "completed_at": "2026-12-31T22:07:53.503777+00:00",
+  "latest_date": "2026-12-31",
   "total_story_count": 70,
   "today_story_count": 10,
   "level_distribution": {
@@ -55,48 +45,48 @@
   "fallback_image_count": 9,
   "fallback_images": [
     {
-      "article_id": "d2648a4598c639a225",
-      "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+      "article_id": "5cba993e058c76ec23",
+      "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "d64a5fef864c3e5ba4",
-      "title": "Snap to pay up to $500M US, overhaul platform in U.S. teen safety harm settlement",
+      "article_id": "2db11b6772e74fcc09",
+      "title": "Content creators are shaping the Canadian political conversation. Are guardrails needed?",
       "reason": "Selected image was unavailable: ValueError"
     },
     {
-      "article_id": "66e5f3f153b4fde0f9",
-      "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+      "article_id": "2bbc7ca2d30d0a510f",
+      "title": "What the U.S.'s Protect College Sports Act means for Canadian athletes",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "73fa8292ff5e0b0353",
-      "title": "Canada's men's World Cup squad is Canadian Press' top team for 2026 after historic run",
-      "reason": "Selected image was unavailable: ValueError"
-    },
-    {
-      "article_id": "e8335930c37033ec75",
-      "title": "Winter Weather Advisory issued December 30 at 6:51PM EST until December 30 at 7:00PM EST by NWS Caribou ME",
+      "article_id": "9afd4e3b37e33a7112",
+      "title": "Philomena Lee, Irish mother who inspired Oscar-nominated film, has died at 93",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "29d56fab852797c62a",
-      "title": "Winter Storm Warning issued December 30 at 6:51PM EST until December 30 at 7:00PM EST by NWS Caribou ME",
+      "article_id": "79a2c1c849a08818d9",
+      "title": "Special Weather Statement issued December 31 at 1:51PM PST by NWS Sacramento CA",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "fddd2cbe48966f8468",
-      "title": "A Phone Call from the Driver",
+      "article_id": "c67532264e1d6998b9",
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
       "reason": "No usable free image candidate"
     },
     {
-      "article_id": "f83f0718bca8830c6f",
-      "title": "Meeting a New Neighbor",
-      "reason": "Selected image was unavailable: ValueError"
+      "article_id": "0413c7e61aa96872ff",
+      "title": "Changing a Train Ticket",
+      "reason": "No usable free image candidate"
     },
     {
-      "article_id": "8811028523026abc48",
-      "title": "Laundry Before the Rain",
+      "article_id": "2d0c2d0a5e7e18b2dd",
+      "title": "Sending a Parcel",
+      "reason": "No usable free image candidate"
+    },
+    {
+      "article_id": "91c5a63131bfb348fb",
+      "title": "Change at the Market",
       "reason": "No usable free image candidate"
     }
   ]
